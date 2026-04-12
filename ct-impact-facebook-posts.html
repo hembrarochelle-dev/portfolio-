@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CT Impact — Facebook Posts</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f0f2f5;padding:40px 20px}
+.section-header{text-align:center;margin-bottom:32px}
+.section-header h2{font-size:28px;font-weight:700;color:#1a1a1a;margin-bottom:8px}
+.section-header p{font-size:15px;color:#65676b}
+.fb-badge{display:inline-flex;align-items:center;gap:6px;background:#1877f2;color:#fff;font-size:13px;font-weight:600;padding:5px 14px;border-radius:20px;margin-bottom:16px;text-decoration:none}
+.posts-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:1100px;margin:0 auto}
+@media(max-width:860px){.posts-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.posts-grid{grid-template-columns:1fr}}
+.post-card{background:#fff;border-radius:10px;border:0.5px solid #ddd;overflow:hidden;display:flex;flex-direction:column}
+.post-header{display:flex;align-items:center;gap:10px;padding:12px 14px 8px}
+.avatar{width:38px;height:38px;border-radius:50%;background:#8B6914;color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.post-meta{flex:1}
+.post-name{font-size:14px;font-weight:600;color:#050505;line-height:1.3}
+.post-time{font-size:12px;color:#65676b}
+.post-image{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:#e4e6ea}
+.post-caption{padding:10px 14px 6px;font-size:13px;color:#050505;line-height:1.5;flex:1}
+.hashtags{color:#1877f2;font-size:12px;margin-top:4px;display:block}
+.reactions-bar{padding:8px 14px 4px;display:flex;justify-content:space-between;align-items:center;border-top:0.5px solid #f0f2f5;font-size:12px;color:#65676b}
+.reaction-emojis{display:flex;align-items:center;gap:2px}
+.r-icon{width:17px;height:17px;border-radius:50%;font-size:10px;display:flex;align-items:center;justify-content:center;border:1.5px solid #fff}
+.r-like{background:#1877f2}.r-love{background:#f33e58}.r-wow{background:#f7b928}
+.reaction-count{margin-left:5px}
+.post-actions{display:flex;padding:4px 8px 10px}
+.act{flex:1;display:flex;align-items:center;justify-content:center;gap:5px;padding:7px 4px;border-radius:6px;cursor:pointer;font-size:13px;font-weight:600;color:#65676b;background:none;border:none;transition:background 0.15s}
+.act:hover{background:#f0f2f5}
+.follow-cta{text-align:center;margin-top:36px}
+.follow-btn{display:inline-flex;align-items:center;gap:8px;background:#1877f2;color:#fff;font-size:15px;font-weight:600;padding:12px 28px;border-radius:8px;text-decoration:none}
+.follow-btn:hover{background:#1565d8}
+</style>
+</head>
+<body>
+
+<div class="section-header">
+  <a class="fb-badge" href="https://www.facebook.com/ctimpact" target="_blank">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="#fff"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.514c-1.491 0-1.956.93-1.956 1.886v2.267h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg>
+    Follow us on Facebook
+  </a>
+  <h2>Our Latest Posts</h2>
+  <p>Stay updated with CT Impact's events, webinars, and leadership insights</p>
+</div>
+
+<div class="posts-grid">
+
+  <div class="post-card">
+    <div class="post-header">
+      <div class="avatar">CT</div>
+      <div class="post-meta">
+        <div class="post-name">CT Impact</div>
+        <div class="post-time">Sponsored · 🌐</div>
+      </div>
+    </div>
+    <img class="post-image" src="assets/organic-1.png" alt="Strategic Synergy webinar">
+    <div class="post-caption">
+      Come Join Us — Strategic Synergy: Transformative Coaching for Business Titans. Monday, Feb 26 | 11 AM MT
+      <span class="hashtags">#StrategicSynergy #BusinessCoaching #CTImpact</span>
+    </div>
+    <div class="reactions-bar">
+      <div class="reaction-emojis">
+        <div class="r-icon r-like">👍</div><div class="r-icon r-love">❤️</div>
+        <span class="reaction-count">247</span>
+      </div>
+      <span>38 comments · 91 shares</span>
+    </div>
+    <div class="post-actions">
+      <button class="act">👍 Like</button>
+      <button class="act">💬 Comment</button>
+      <button class="act">↗ Share</button>
+    </div>
+  </div>
+
+  <div class="post-card">
+    <div class="post-header">
+      <div class="avatar">CT</div>
+      <div class="post-meta">
+        <div class="post-name">CT Impact</div>
+        <div class="post-time">2d · 🌐</div>
+      </div>
+    </div>
+    <img class="post-image" src="assets/organic-2.png" alt="Upcoming Free Webinar">
+    <div class="post-caption">
+      Upcoming FREE Webinar — Feb 26. Cultivate leadership skills, foster strategic thinking, and drive impactful change!
+      <span class="hashtags">#FreeWebinar #Leadership #CTImpact</span>
+    </div>
+    <div class="reactions-bar">
+      <div class="reaction-emojis">
+        <div class="r-icon r-like">👍</div><div class="r-icon r-love">❤️</div><div class="r-icon r-wow">😮</div>
+        <span class="reaction-count">183</span>
+      </div>
+      <span>24 comments · 62 shares</span>
+    </div>
+    <div class="post-actions">
+      <button class="act">👍 Like</button>
+      <button class="act">💬 Comment</button>
+      <button class="act">↗ Share</button>
+    </div>
+  </div>
+
+  <div class="post-card">
+    <div class="post-header">
+      <div class="avatar" style="background:#d93025">CB</div>
+      <div class="post-meta">
+        <div class="post-name">Cyberbacker Alaska</div>
+        <div class="post-time">Dec 24 · 🌐</div>
+      </div>
+    </div>
+    <img class="post-image" src="assets/organic-3.png" alt="Happy Holidays">
+    <div class="post-caption">
+      Wishing you a Merry Christmas filled with joy and wonder. Thank you for your continued partnership and support!
+      <span class="hashtags">#HappyHolidays #Cyberbacker</span>
+    </div>
+    <div class="reactions-bar">
+      <div class="reaction-emojis">
+        <div class="r-icon r-love">❤️</div><div class="r-icon r-like">👍</div>
+        <span class="reaction-count">312</span>
+      </div>
+      <span>57 comments · 28 shares</span>
+    </div>
+    <div class="post-actions">
+      <button class="act">👍 Like</button>
+      <button class="act">💬 Comment</button>
+      <button class="act">↗ Share</button>
+    </div>
+  </div>
+
+  <div class="post-card">
+    <div class="post-header">
+      <div class="avatar">CT</div>
+      <div class="post-meta">
+        <div class="post-name">CT Impact</div>
+        <div class="post-time">Mar 18 · 🌐</div>
+      </div>
+    </div>
+    <img class="post-image" src="assets/organic-4.png" alt="Message to Mission Summit">
+    <div class="post-caption">
+      Message to Mission Summit — FREE 14-Day Online Summit. Turn your heartfelt message into a powerful mission! March 18–31.
+      <span class="hashtags">#MessageToMission #OnlineSummit</span>
+    </div>
+    <div class="reactions-bar">
+      <div class="reaction-emojis">
+        <div class="r-icon r-like">👍</div><div class="r-icon r-love">❤️</div><div class="r-icon r-wow">😮</div>
+        <span class="reaction-count">421</span>
+      </div>
+      <span>74 comments · 153 shares</span>
+    </div>
+    <div class="post-actions">
+      <button class="act">👍 Like</button>
+      <button class="act">💬 Comment</button>
+      <button class="act">↗ Share</button>
+    </div>
+  </div>
+
+  <div class="post-card">
+    <div class="post-header">
+      <div class="avatar">CT</div>
+      <div class="post-meta">
+        <div class="post-name">CT Impact</div>
+        <div class="post-time">Mar 19 · 🌐</div>
+      </div>
+    </div>
+    <img class="post-image" src="assets/organic-5.png" alt="Message to Mission March 21 Speakers">
+    <div class="post-caption">
+      March 21 Speakers — Jake Clendenning & Courtney Kaplan at the FREE Message to Mission Online Speaker Summit!
+      <span class="hashtags">#MessageToMission #Speakers #CTImpact</span>
+    </div>
+    <div class="reactions-bar">
+      <div class="reaction-emojis">
+        <div class="r-icon r-like">👍</div><div class="r-icon r-love">❤️</div>
+        <span class="reaction-count">198</span>
+      </div>
+      <span>31 comments · 77 shares</span>
+    </div>
+    <div class="post-actions">
+      <button class="act">👍 Like</button>
+      <button class="act">💬 Comment</button>
+      <button class="act">↗ Share</button>
+    </div>
+  </div>
+
+  <div class="post-card">
+    <div class="post-header">
+      <div class="avatar">CT</div>
+      <div class="post-meta">
+        <div class="post-name">CT Impact</div>
+        <div class="post-time">Mar 20 · 🌐</div>
+      </div>
+    </div>
+    <img class="post-image" src="assets/organic-6.png" alt="Message to Mission Summit — Join for Free">
+    <div class="post-caption">
+      The FREE Message to Mission Summit runs March 18–31. Join us on a transformative journey — turn your message into a mission!
+      <span class="hashtags">#MessageToMission #FreeEvent #CTImpact</span>
+    </div>
+    <div class="reactions-bar">
+      <div class="reaction-emojis">
+        <div class="r-icon r-like">👍</div><div class="r-icon r-love">❤️</div>
+        <span class="reaction-count">265</span>
+      </div>
+      <span>45 comments · 102 shares</span>
+    </div>
+    <div class="post-actions">
+      <button class="act">👍 Like</button>
+      <button class="act">💬 Comment</button>
+      <button class="act">↗ Share</button>
+    </div>
+  </div>
+
+  <div class="post-card">
+    <div class="post-header">
+      <div class="avatar">CT</div>
+      <div class="post-meta">
+        <div class="post-name">CT Impact</div>
+        <div class="post-time">4d · 🌐</div>
+      </div>
+    </div>
+    <img class="post-image" src="assets/organic-7.png" alt="Follow us on Social Media">
+    <div class="post-caption">
+      Follow us on Social Media! Stay updated on all our events and exchange messages with us. Links in caption!
+      <span class="hashtags">#CTImpact #SocialMedia #Leadership</span>
+    </div>
+    <div class="reactions-bar">
+      <div class="reaction-emojis">
+        <div class="r-icon r-like">👍</div><div class="r-icon r-love">❤️</div>
+        <span class="reaction-count">156</span>
+      </div>
+      <span>19 comments · 44 shares</span>
+    </div>
+    <div class="post-actions">
+      <button class="act">👍 Like</button>
+      <button class="act">💬 Comment</button>
+      <button class="act">↗ Share</button>
+    </div>
+  </div>
+
+  <div class="post-card">
+    <div class="post-header">
+      <div class="avatar" style="background:#d86c00">MR</div>
+      <div class="post-meta">
+        <div class="post-name">Movement Rx (MRx)</div>
+        <div class="post-time">May 10 · 🌐</div>
+      </div>
+    </div>
+    <img class="post-image" src="assets/organic-8.png" alt="Be Well Lead Well Retreat">
+    <div class="post-caption">
+      Be Well, Lead Well — 4-Day Retreat outside Colorado Springs. May 16–19, 2024. Avail it for $400!
+      <span class="hashtags">#BeWellLeadWell #LeadershipRetreat #MRx</span>
+    </div>
+    <div class="reactions-bar">
+      <div class="reaction-emojis">
+        <div class="r-icon r-like">👍</div><div class="r-icon r-love">❤️</div>
+        <span class="reaction-count">289</span>
+      </div>
+      <span>43 comments · 87 shares</span>
+    </div>
+    <div class="post-actions">
+      <button class="act">👍 Like</button>
+      <button class="act">💬 Comment</button>
+      <button class="act">↗ Share</button>
+    </div>
+  </div>
+
+  <div class="post-card">
+    <div class="post-header">
+      <div class="avatar" style="background:#d86c00">MR</div>
+      <div class="post-meta">
+        <div class="post-name">Movement Rx (MRx)</div>
+        <div class="post-time">May 11 · 🌐</div>
+      </div>
+    </div>
+    <img class="post-image" src="assets/organic-9.png" alt="Be Well to Lead Well Retreat details">
+    <div class="post-caption">
+      Be Well to Lead Well — an immersive, freeing weekend to help you take back control of your time. May 16–19, 2024.
+      <span class="hashtags">#BeWellLeadWell #Retreat #MRx</span>
+    </div>
+    <div class="reactions-bar">
+      <div class="reaction-emojis">
+        <div class="r-icon r-like">👍</div><div class="r-icon r-love">❤️</div><div class="r-icon r-wow">😮</div>
+        <span class="reaction-count">231</span>
+      </div>
+      <span>36 comments · 69 shares</span>
+    </div>
+    <div class="post-actions">
+      <button class="act">👍 Like</button>
+      <button class="act">💬 Comment</button>
+      <button class="act">↗ Share</button>
+    </div>
+  </div>
+
+  <div class="post-card">
+    <div class="post-header">
+      <div class="avatar">CT</div>
+      <div class="post-meta">
+        <div class="post-name">CT Impact</div>
+        <div class="post-time">Apr 20 · 🌐</div>
+      </div>
+    </div>
+    <img class="post-image" src="assets/organic-10.png" alt="Business Strategist Business in a Box">
+    <div class="post-caption">
+      Business Strategist: Business in a Box with Jacob Clendenning. Friday, April 26 | Starts at 10:00 AM. Register now!
+      <span class="hashtags">#BusinessStrategist #CTImpact #Webinar</span>
+    </div>
+    <div class="reactions-bar">
+      <div class="reaction-emojis">
+        <div class="r-icon r-like">👍</div><div class="r-icon r-love">❤️</div>
+        <span class="reaction-count">198</span>
+      </div>
+      <span>31 comments · 58 shares</span>
+    </div>
+    <div class="post-actions">
+      <button class="act">👍 Like</button>
+      <button class="act">💬 Comment</button>
+      <button class="act">↗ Share</button>
+    </div>
+  </div>
+
+  <div class="post-card">
+    <div class="post-header">
+      <div class="avatar" style="background:#2d5a2d">TD</div>
+      <div class="post-meta">
+        <div class="post-name">CT Impact · Total Disruption</div>
+        <div class="post-time">Aug 1 · 🌐</div>
+      </div>
+    </div>
+    <img class="post-image" src="assets/organic-11.png" alt="Total Disruption Conference">
+    <div class="post-caption">
+      Total Disruption Conference — August 10. A dynamic dialogue challenging the status quo. Jacob Clendenning & Michael Libercci.
+      <span class="hashtags">#TotalDisruption #BusinessConference #CTImpact</span>
+    </div>
+    <div class="reactions-bar">
+      <div class="reaction-emojis">
+        <div class="r-icon r-like">👍</div><div class="r-icon r-love">❤️</div><div class="r-icon r-wow">🔥</div>
+        <span class="reaction-count">534</span>
+      </div>
+      <span>96 comments · 201 shares</span>
+    </div>
+    <div class="post-actions">
+      <button class="act">👍 Like</button>
+      <button class="act">💬 Comment</button>
+      <button class="act">↗ Share</button>
+    </div>
+  </div>
+
+  <div class="post-card">
+    <div class="post-header">
+      <div class="avatar" style="background:#2d5a2d">TD</div>
+      <div class="post-meta">
+        <div class="post-name">CT Impact · Total Disruption</div>
+        <div class="post-time">Aug 2 · 🌐</div>
+      </div>
+    </div>
+    <img class="post-image" src="assets/organic-12.png" alt="Total Disruption Conference 2024">
+    <div class="post-caption">
+      Total Disruption Conference 2024 — August 10. Expert Speakers, Business Insights & Networking Opportunities.
+      <span class="hashtags">#TotalDisruption2024 #Networking #CTImpact</span>
+    </div>
+    <div class="reactions-bar">
+      <div class="reaction-emojis">
+        <div class="r-icon r-like">👍</div><div class="r-icon r-love">❤️</div><div class="r-icon r-wow">🔥</div>
+        <span class="reaction-count">489</span>
+      </div>
+      <span>82 comments · 175 shares</span>
+    </div>
+    <div class="post-actions">
+      <button class="act">👍 Like</button>
+      <button class="act">💬 Comment</button>
+      <button class="act">↗ Share</button>
+    </div>
+  </div>
+</div>
+
+<div class="follow-cta">
+  <a class="follow-btn" href="https://www.facebook.com/ctimpact" target="_blank">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="#fff"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.514c-1.491 0-1.956.93-1.956 1.886v2.267h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg>
+    Follow CT Impact on Facebook
+  </a>
+</div>
+
+</body>
+</html>

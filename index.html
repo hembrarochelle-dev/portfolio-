@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing & SEO Associate | Strategic Growth Portfolio</title>
+    <meta name="description"
+        content="Professional portfolio of a Marketing & SEO Associate specializing in results-driven strategic growth, high-conversion copywriting, and enterprise performance reporting.">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'off-white': '#F9F9F9',
+                        'charcoal': '#1A1A1A',
+                        'gold': '#C5A059',
+                        'gold-light': '#D4B880',
+                    },
+                    fontFamily: {
+                        'serif': ['"Playfair Display"', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s ease-out forwards',
+                        'dropdown-fade': 'dropdownFade 0.3s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        dropdownFade: {
+                            '0%': { opacity: '0', transform: 'translateY(-10px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F9F9F9;
+            color: #1A1A1A;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 1px;
+            bottom: -2px;
+            left: 0;
+            background-color: #C5A059;
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .btn-gold {
+            background-color: #C5A059;
+            color: white;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .btn-gold:hover {
+            background-color: #1A1A1A;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(197, 160, 89, 0.1);
+            transition: all 0.4s ease;
+        }
+
+        .glass-card:hover {
+            border-color: rgba(197, 160, 89, 0.5);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Dropdown transition */
+        .dropdown-menu {
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(-10px);
+            transition: all 0.3s ease-out;
+        }
+
+        .group:hover .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        /* Accordion transition for mobile */
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+
+        .accordion-active .accordion-content {
+            max-height: 500px;
+        }
+    </style>
+</head>
+
+<body class="bg-off-white text-charcoal selection:bg-gold selection:text-white">
+
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 w-full z-50 bg-off-white/80 backdrop-blur-md border-b border-charcoal/5">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="text-2xl font-serif font-bold tracking-tighter">
+                RH<span class="text-gold">.</span>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center space-x-8 text-xs font-bold tracking-widest uppercase">
+                <a href="index.html#home" class="nav-link text-charcoal/70 hover:text-gold transition-colors">Home</a>
+                <a href="testimonials.html"
+                    class="nav-link text-charcoal/70 hover:text-gold transition-colors">Testimonials</a>
+
+                <!-- Social Media Dropdown -->
+                <div class="relative group h-20 flex items-center">
+                    <button class="nav-link text-charcoal/70 hover:text-gold transition-colors flex items-center gap-1">
+                        Social Media <svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
+                        </svg>
+                    </button>
+                    <div
+                        class="dropdown-menu absolute top-20 left-0 w-48 bg-white border border-charcoal/5 shadow-xl py-4">
+                        <a href="organic.html"
+                            class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Organic</a>
+                        <a href="analytics.html"
+                            class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Insights
+                            & Analytics</a>
+                        <a href="wellness-case-study.html"
+                            class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">1,200%
+                            Reach Growth</a>
+                    </div>
+                </div>
+
+                <!-- SEO Dropdown -->
+                <div class="relative group h-20 flex items-center">
+                    <button class="nav-link text-charcoal/70 hover:text-gold transition-colors flex items-center gap-1">
+                        SEO <svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
+                        </svg>
+                    </button>
+                    <div
+                        class="dropdown-menu absolute top-20 left-0 w-56 bg-white border border-charcoal/5 shadow-xl py-4">
+                        <div
+                            class="px-6 py-2 text-[8px] text-charcoal/40 font-bold uppercase tracking-[0.2em] pointer-events-none">
+                            Case Studies</div>
+                        <a href="local-seo.html"
+                            class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Local
+                            SEO Case Study 1</a>
+                        <a href="seo-case-study-2.html"
+                            class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Local
+                            SEO Case Study 2</a>
+                        <a href="funnels-ad-copy.html"
+                            class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Funnels
+                            & Ad Copy</a>
+                        <a href="google-ads.html"
+                            class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Google
+                            Ads</a>
+                    </div>
+                </div>
+
+                <div class="relative group h-20 flex items-center">
+                    <button class="nav-link text-charcoal/70 hover:text-gold transition-colors flex items-center gap-1">
+                        Web Development <svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
+                        </svg>
+                    </button>
+                    <div
+                        class="dropdown-menu absolute top-20 left-0 w-48 bg-white border border-charcoal/5 shadow-xl py-4">
+                        <a href="uiux-coming-soon.html"
+                            class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">UI/UX
+                            (Coming Soon)</a>
+                        <a href="portfolio-development.html"
+                            class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Websites</a>
+                    </div>
+                </div>
+
+                <a href="tools.html" class="nav-link text-charcoal/70 hover:text-gold transition-colors">Tools</a>
+            </div>
+
+            <div class="lg:hidden">
+                <button id="mobile-menu-button" class="p-2 text-charcoal">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                            d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <a href="contact.html"
+                class="hidden lg:block border border-charcoal/20 px-6 py-2 text-xs font-bold tracking-widest uppercase hover:bg-charcoal hover:text-white transition-colors">
+                Contact
+            </a>
+        </div>
+
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu"
+            class="hidden lg:hidden bg-off-white border-t border-charcoal/5 absolute top-20 left-0 w-full overflow-y-auto max-h-[calc(100vh-80px)] shadow-2xl">
+            <div class="px-6 py-8 space-y-6 text-xs font-bold tracking-widest uppercase">
+                <a href="index.html#home" class="block py-2 border-b border-charcoal/5">Home</a>
+                <a href="testimonials.html" class="block py-2 border-b border-charcoal/5">Testimonials</a>
+
+                <!-- Mobile Accordion Social -->
+                <div class="mobile-accordion">
+                    <button
+                        class="accordion-trigger w-full flex justify-between items-center py-2 border-b border-charcoal/5">
+                        Social Media <svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
+                        </svg>
+                    </button>
+                    <div class="accordion-content bg-charcoal/5">
+                        <a href="organic.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Organic</a>
+                        <a href="analytics.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Insights
+                            & Analytics</a>
+                        <a href="wellness-case-study.html"
+                            class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">1,200% Reach Growth</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Accordion SEO -->
+                <div class="mobile-accordion">
+                    <button
+                        class="accordion-trigger w-full flex justify-between items-center py-2 border-b border-charcoal/5">
+                        SEO <svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
+                        </svg>
+                    </button>
+                    <div class="accordion-content bg-charcoal/5">
+                        <div
+                            class="px-6 py-3 border-b border-charcoal/5 text-[8px] text-charcoal/40 font-bold uppercase tracking-[0.2em] pointer-events-none">
+                            Case Studies</div>
+                        <a href="local-seo.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Local SEO
+                            Case Study 1</a>
+                        <a href="seo-case-study-2.html"
+                            class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Local SEO Case Study 2</a>
+                        <a href="funnels-ad-copy.html"
+                            class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Funnels & Ad Copy</a>
+                        <a href="google-ads.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Google
+                            Ads</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Accordion Web Dev -->
+                <div class="mobile-accordion">
+                    <button
+                        class="accordion-trigger w-full flex justify-between items-center py-2 border-b border-charcoal/5">
+                        Web Development <svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
+                        </svg>
+                    </button>
+                    <div class="accordion-content bg-charcoal/5">
+                        <a href="uiux-coming-soon.html"
+                            class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">UI/UX (Coming Soon)</a>
+                        <a href="portfolio-development.html"
+                            class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Websites</a>
+                    </div>
+                </div>
+
+                <a href="tools.html" class="block py-2 border-b border-charcoal/5">Tools</a>
+
+                <a href="contact.html"
+                    class="block py-4 mt-6 text-center bg-charcoal text-white hover:bg-gold transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home"
+            class="relative min-h-screen flex flex-col justify-center pt-20 overflow-hidden bg-charcoal text-white">
+
+            <div class="flex-grow flex items-center justify-center px-6">
+                <div class="max-w-4xl text-center animate-fade-in relative z-10 w-full">
+                    <span class="text-gold font-medium tracking-[0.3em] uppercase text-sm block mb-6 animate-slide-up"
+                        style="animation-delay: 0.2s">Marketing &amp; SEO Specialist</span>
+                    <h1 class="text-6xl md:text-8xl font-serif font-medium leading-tight mb-8 animate-slide-up"
+                        style="animation-delay: 0.4s">
+                        Strategic SEO &amp; <br><span class="italic text-gold">Digital Marketing.</span>
+                    </h1>
+                    <p class="text-lg md:text-xl text-white/80 max-w-2xl mx-auto mb-10 font-light animate-slide-up"
+                        style="animation-delay: 0.6s">
+                        Elevating brands through data-driven insights, technical precision, and sophisticated visual
+                        storytelling.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4 animate-slide-up"
+                        style="animation-delay: 0.8s">
+                        <a href="https://calendar.app.google/vtZ5pcv2rukyY9pw8" target="_blank"
+                            class="btn-gold px-10 py-4 text-sm font-bold tracking-widest uppercase text-center block w-full sm:w-auto">
+                            Book a Call
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Static Service Strip placed at the absolute bottom -->
+            <div
+                class="w-full bg-charcoal border-t border-b border-white/10 py-5 text-sm font-sans font-medium tracking-wide text-white/80 flex justify-center items-center mt-auto">
+                <div class="flex flex-wrap justify-center items-center gap-3 sm:gap-6 px-6 text-center">
+                    <span>SEO</span>
+                    <span class="text-gold">&bull;</span>
+                    <span>Social Media Management</span>
+                    <span class="text-gold">&bull;</span>
+                    <span>Pay-Per-Click</span>
+                    <span class="text-gold">&bull;</span>
+                    <span>AI-Marketing Execution</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section class="max-w-7xl mx-auto px-6 py-24 pb-8 animate-fade-in" style="animation-delay: 1.0s">
+            <div class="text-center mb-10">
+                <span class="text-gold font-medium tracking-[0.4em] uppercase text-2xl md:text-3xl block">Certified
+                    In</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-16 items-stretch">
+                <div
+                    class="bg-white/60 backdrop-blur-md border border-charcoal/5 rounded-2xl shadow-[0_8px_30px_rgba(0,0,0,0.04)] flex items-center justify-center overflow-hidden transition-transform hover:-translate-y-1 h-[350px] lg:h-[450px]">
+                    <img src="assets/google-analytics-cert.png" alt="Google Analytics Certification"
+                        class="w-full h-full object-contain p-4 rounded-2xl">
+                </div>
+                <div
+                    class="bg-white/60 backdrop-blur-md border border-charcoal/5 rounded-2xl shadow-[0_8px_30px_rgba(0,0,0,0.04)] flex items-center justify-center overflow-hidden transition-transform hover:-translate-y-1 h-[350px] lg:h-[450px]">
+                    <img src="assets/ft-set-cert.png" alt="FT SET Certification"
+                        class="w-full h-full object-contain p-4 rounded-2xl">
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Section -->
+        <section class="max-w-7xl mx-auto px-6 py-24">
+            <div class="max-w-5xl mx-auto animate-fade-in" style="animation-delay: 1s">
+                <div
+                    class="relative aspect-video w-full overflow-hidden bg-black rounded-lg shadow-2xl border border-charcoal/10 group">
+                    <video id="intro-video" class="absolute inset-0 w-full h-full object-cover" controls
+                        preload="metadata"
+                        onplay="document.getElementById('video-overlay').classList.add('opacity-0', 'pointer-events-none')"
+                        onpause="document.getElementById('video-overlay').classList.remove('opacity-0', 'pointer-events-none')">
+                        <source src="assets/intro-video.mov" type="video/mp4">
+                        <source src="assets/intro-video.mov" type="video/quicktime">
+                        Your browser does not support the video tag.
+                    </video>
+
+                    <!-- Blurry Overlay + Play Button -->
+                    <div id="video-overlay"
+                        class="absolute inset-0 z-10 flex flex-col items-center justify-center bg-black/40 backdrop-blur-md cursor-pointer transition-all duration-500"
+                        onclick="document.getElementById('intro-video').play()">
+
+                        <!-- Play Button UI -->
+                        <div
+                            class="w-20 h-20 bg-white/10 border border-white/20 backdrop-blur-lg rounded-full flex items-center justify-center shadow-2xl transition-transform duration-300 group-hover:scale-110 group-hover:bg-gold group-hover:border-gold">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-white ml-1 fill-current"
+                                viewBox="0 0 24 24">
+                                <path d="M8 5v14l11-7z" />
+                            </svg>
+                        </div>
+                        <span class="mt-6 text-white/90 font-sans tracking-[0.2em] uppercase text-xs font-semibold">Know
+                            me more!</span>
+                    </div>
+                </div>
+                <p class="text-center mt-8 font-serif italic text-charcoal/50 text-base md:text-lg">
+                    A brief introduction to my strategic approach.
+                </p>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="py-40 bg-charcoal text-off-white overflow-hidden relative">
+            <div class="max-w-7xl mx-auto px-6 relative z-10">
+                <div class="grid lg:grid-cols-2 gap-20 items-center">
+                    <!-- Left Column: Headshot -->
+                    <div class="relative group animate-fade-in">
+                        <div class="absolute -top-10 -left-10 w-40 h-40 border-l border-t border-gold/30"></div>
+                        <div class="relative overflow-hidden rounded-sm shadow-2xl">
+                            <img src="assets/elle-headshot-replacement.jpg" alt="Rochelle Elle Hembra"
+                                class="w-full h-auto object-cover">
+                        </div>
+                        <div class="absolute -bottom-6 -right-6 w-32 h-32 border-r border-b border-gold/30"></div>
+                    </div>
+
+                    <!-- Right Column: Manifesto Text -->
+                    <div class="space-y-12">
+                        <div class="space-y-6">
+                            <span
+                                class="text-gold font-medium tracking-[0.4em] uppercase text-xs block animate-fade-in">The
+                                Associate Narrative</span>
+                            <h2 class="text-4xl md:text-6xl font-serif leading-tight animate-slide-up">
+                                Strategic Growth. <br>
+                                <span class="italic text-gold border-b border-gold/20 pb-2">Technical Precision.</span>
+                                <br>
+                                AI-Enhanced Execution.
+                            </h2>
+                        </div>
+
+                        <div class="space-y-10 text-lg md:text-xl font-light text-off-white/80 leading-relaxed">
+                            <p class="animate-slide-up" style="animation-delay: 0.2s">
+                                I am a Marketing & SEO Associate dedicated to bridging the gap between high-end brand
+                                identity and measurable digital performance.
+                            </p>
+
+                            <p class="animate-slide-up" style="animation-delay: 0.4s">
+                                My career is anchored in data-backed wins, most notably driving a <span
+                                    class="text-white font-medium">1,200% increase</span> in social media engagement and
+                                follower growth for Elite Wellness platforms. I specialize in scaling brand visibility
+                                through technical SEO audits, landing page optimization, and high-conversion
+                                copywriting.
+                            </p>
+
+                            <p class="animate-slide-up" style="animation-delay: 0.6s">
+                                To deliver results at the speed of modern business, I have fully integrated <span
+                                    class="italic font-serif text-white">AI-driven workflows</span> into my strategy. By
+                                leveraging advanced AI tools for deep data analysis, automated reporting, and content
+                                scaling, I am able to execute complex marketing missions with a level of precision and
+                                speed that traditional methods can't match.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Feedback Section -->
+        <section id="feedback" class="py-40 bg-off-white overflow-hidden border-t border-charcoal/5">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid lg:grid-cols-2 gap-20 items-center">
+                    <!-- Left Column: Quote -->
+                    <div class="space-y-8 animate-fade-in">
+                        <span class="text-gold font-medium tracking-[0.4em] uppercase text-xs block">Client
+                            Feedback</span>
+                        <blockquote class="text-4xl md:text-5xl font-serif leading-tight text-charcoal italic">
+                            "Elle achieved an impressive <span class="text-gold">1,200% increase</span> in social media
+                            engagement and follower growth. She has demonstrated outstanding performance in her role."
+                        </blockquote>
+                    </div>
+
+                    <!-- Right Column: Amanda -->
+                    <div class="relative group animate-fade-in" style="animation-delay: 0.3s">
+                        <div class="flex flex-col items-center lg:items-end">
+                            <div
+                                class="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-white shadow-2xl mb-8">
+                                <img src="assets/amanda-headshot.png" alt="Amanda" class="w-full h-full object-cover">
+                            </div>
+                            <div class="text-right">
+                                <p class="text-2xl font-serif text-charcoal leading-none mb-1">Amanda</p>
+                                <p class="text-gold font-medium tracking-widest uppercase text-xs">Clinical Director</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Centered CTA -->
+                <div class="mt-24 text-center animate-fade-in" style="animation-delay: 0.6s">
+                    <a href="testimonials.html"
+                        class="px-12 py-5 text-sm font-bold tracking-[0.2em] uppercase border border-charcoal/10 hover:border-charcoal transition-all duration-500 hover:bg-charcoal hover:text-white inline-block">
+                        What Clients Say
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ready to Scale Section -->
+        <section id="reports" class="py-40 bg-charcoal text-off-white text-center relative overflow-hidden">
+            <div class="absolute inset-0 opacity-5">
+                <div class="absolute top-0 right-0 w-96 h-96 bg-gold blur-[120px]"></div>
+                <div class="absolute bottom-0 left-0 w-96 h-96 bg-gold blur-[120px]"></div>
+            </div>
+
+            <div class="max-w-4xl mx-auto px-6 relative z-10">
+                <span class="text-gold font-medium tracking-[0.4em] uppercase text-xs block mb-8">Case Studies</span>
+                <h2 class="text-6xl md:text-8xl font-serif mb-12">Ready to <span class="italic text-gold">Scale?</span>
+                </h2>
+                <div class="flex flex-col items-center gap-8">
+                    <p class="text-xl text-off-white/60 font-light max-w-2xl mb-4">
+                        Let's discuss how data-backed SEO and AI-driven workflows can transform your digital
+                        performance.
+                    </p>
+                    <a href="https://calendar.app.google/vtZ5pcv2rukyY9pw8" target="_blank"
+                        class="btn-gold px-16 py-6 text-sm font-bold tracking-[0.3em] uppercase transition-all duration-500 hover:scale-105">
+                        Book a Call
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- AI Tech Stack Section -->
+        <section class="py-24 px-6 border-t border-charcoal/5">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-16">
+                    <span
+                        class="text-gold font-medium tracking-[0.3em] uppercase text-[10px] block mb-4 italic">Strategic
+                        Foundation</span>
+                    <h2 class="text-3xl md:text-5xl font-serif text-charcoal">The AI Collaboration Ecosystem</h2>
+                </div>
+
+                <div class="grid lg:grid-cols-2 gap-16 items-center">
+                    <div class="space-y-12">
+                        <div class="grid grid-cols-2 gap-8">
+                            <div class="p-8 border border-charcoal/5 rounded-3xl bg-white/50 shadow-sm">
+                                <h4 class="text-[10px] font-bold text-gold uppercase tracking-[0.2em] mb-3 italic">
+                                    Architecture</h4>
+                                <span class="text-xl font-serif text-charcoal">Antigravity</span>
+                            </div>
+                            <div class="p-8 border border-charcoal/5 rounded-3xl bg-white/50 shadow-sm">
+                                <h4 class="text-[10px] font-bold text-gold uppercase tracking-[0.2em] mb-3 italic">
+                                    Analytics</h4>
+                                <span class="text-xl font-serif text-charcoal">Gemini</span>
+                            </div>
+                            <div class="p-8 border border-charcoal/5 rounded-3xl bg-white/50 shadow-sm">
+                                <h4 class="text-[10px] font-bold text-gold uppercase tracking-[0.2em] mb-3 italic">
+                                    Editorial</h4>
+                                <span class="text-xl font-serif text-charcoal">Claude</span>
+                            </div>
+                            <div class="p-8 border border-charcoal/5 rounded-3xl bg-white/50 shadow-sm">
+                                <h4 class="text-[10px] font-bold text-gold uppercase tracking-[0.2em] mb-3 italic">
+                                    Creative</h4>
+                                <span class="text-xl font-serif text-charcoal">ChatGPT</span>
+                            </div>
+                        </div>
+                        <div class="pt-4 text-center lg:text-left">
+                            <a href="portfolio-development.html"
+                                class="inline-block text-[12px] font-bold uppercase tracking-widest text-gold border-b border-gold/30 pb-1 hover:border-gold transition-all">
+                                View Engineering Strategy →
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Logo Grid Card as per screenshot -->
+                    <div
+                        class="bg-white rounded-[2.5rem] shadow-[0_30px_60px_rgba(0,0,0,0.1)] overflow-hidden border border-charcoal/5">
+                        <div class="grid grid-cols-2">
+                            <!-- ChatGPT -->
+                            <div
+                                class="aspect-square flex items-center justify-center p-12 border-r border-b border-charcoal/5">
+                                <img src="assets/gpt-logo-replacement.png" alt="ChatGPT"
+                                    class="w-24 h-24 object-contain hover:scale-110 transition-transform duration-500">
+                            </div>
+                            <!-- Gemini -->
+                            <div class="aspect-square flex items-center justify-center p-12 border-b border-charcoal/5">
+                                <img src="assets/gemini-logo.webp" alt="Gemini"
+                                    class="w-24 h-24 object-contain hover:scale-110 transition-transform duration-500">
+                            </div>
+                            <!-- Claude -->
+                            <div class="aspect-square flex items-center justify-center p-12 border-r border-charcoal/5">
+                                <img src="assets/claude-logo.svg" alt="Claude"
+                                    class="w-20 h-20 object-contain hover:scale-110 transition-transform duration-500">
+                            </div>
+                            <!-- Antigravity -->
+                            <div class="aspect-square flex items-center justify-center p-12">
+                                <img src="assets/antigravity-logo-replacement.png" alt="Antigravity"
+                                    class="w-20 h-20 object-contain hover:scale-110 transition-transform duration-500">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="bg-off-white py-20 px-6 border-t border-charcoal/5">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
+            <div class="text-3xl font-serif font-bold tracking-tighter">
+                RH<span class="text-gold">.</span>
+            </div>
+            <div class="flex gap-10 text-xs font-bold tracking-[0.2em] uppercase text-charcoal/60">
+                <a href="#" class="hover:text-gold transition-colors">LinkedIn</a>
+                <a href="#" class="hover:text-gold transition-colors">Twitter</a>
+                <a href="#" class="hover:text-gold transition-colors">Instagram</a>
+            </div>
+            <div class="text-xs text-charcoal/40 font-light">
+                &copy; 2026 ROCHELLE HEMBRA. ALL RIGHTS RESERVED.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        const btn = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+        const triggers = document.querySelectorAll('.accordion-trigger');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        triggers.forEach(trigger => {
+            trigger.addEventListener('click', () => {
+                const parent = trigger.parentElement;
+                parent.classList.toggle('accordion-active');
+            });
+        });
+
+        // Close menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+
+</body>
+
+</html>

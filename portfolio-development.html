@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development & Strategy | SEO Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'off-white': '#F9F9F9',
+                        'charcoal': '#1A1A1A',
+                        'gold': '#C5A059',
+                    },
+                    fontFamily: {
+                        'serif': ['"Playfair Display"', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #F9F9F9; color: #1A1A1A; }
+        h1, h2, h3, h4, .font-serif { font-family: 'Playfair Display', serif; }
+        .nav-link { position: relative; transition: color 0.3s ease; }
+        .nav-link::after { content: ''; position: absolute; width: 0; height: 1px; bottom: -2px; left: 0; background-color: #C5A059; transition: width 0.3s ease; }
+        .nav-link:hover::after { width: 100%; }
+        .dropdown-menu { opacity: 0; visibility: hidden; transform: translateY(-10px); transition: all 0.3s ease-out; }
+        .group:hover .dropdown-menu { opacity: 1; visibility: visible; transform: translateY(0); }
+        .accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; }
+        .accordion-active .accordion-content { max-height: 500px; }
+    </style>
+</head>
+<body class="min-h-screen text-charcoal selection:bg-gold selection:text-white pt-20" style="background: linear-gradient(to bottom, #F9F9F9 3%, #F0E8D5 100%); background-attachment: fixed;">
+
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 w-full z-50 bg-off-white/80 backdrop-blur-md border-b border-charcoal/5">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-serif font-bold tracking-tighter hover:opacity-80 transition-opacity">
+                RH<span class="text-gold">.</span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center space-x-8 text-xs font-bold tracking-widest uppercase">
+                <a href="index.html#home" class="nav-link text-charcoal/70 hover:text-gold transition-colors">Home</a>
+                <a href="testimonials.html" class="nav-link text-charcoal/70 hover:text-gold transition-colors">Testimonials</a>
+
+                <!-- Social Media Dropdown -->
+                <div class="relative group h-20 flex items-center">
+                    <button class="nav-link text-charcoal/70 hover:text-gold transition-colors flex items-center gap-1">
+                        Social Media <svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="dropdown-menu absolute top-20 left-0 w-48 bg-white border border-charcoal/5 shadow-xl py-4">
+                        <a href="organic.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Organic</a>
+                        <a href="analytics.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Insights & Analytics</a>
+                        <a href="wellness-case-study.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">1,200% Reach Growth</a>
+                    </div>
+                </div>
+
+                <!-- SEO Dropdown -->
+                <div class="relative group h-20 flex items-center">
+                    <button class="nav-link text-charcoal/70 hover:text-gold transition-colors flex items-center gap-1">
+                        SEO <svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="dropdown-menu absolute top-20 left-0 w-56 bg-white border border-charcoal/5 shadow-xl py-4">
+                        <div class="px-6 py-2 text-[8px] text-charcoal/40 font-bold uppercase tracking-[0.2em] pointer-events-none">Case Studies</div>
+                        <a href="local-seo.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Local SEO Case Study 1</a>
+                        <a href="seo-case-study-2.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Local SEO Case Study 2</a>
+                        <a href="funnels-ad-copy.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Funnels & Ad Copy</a>
+                        <a href="google-ads.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Google Ads</a>
+                    </div>
+                </div>
+
+                <!-- Web Dev Dropdown -->
+                <div class="relative group h-20 flex items-center">
+                    <button class="nav-link text-gold font-extrabold flex items-center gap-1">
+                        Web Development <svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="dropdown-menu absolute top-20 left-0 w-48 bg-white border border-charcoal/5 shadow-xl py-4">
+                        <a href="uiux-coming-soon.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">UI/UX (Coming Soon)</a>
+                        <a href="portfolio-development.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors text-gold font-bold">Websites</a>
+                    </div>
+                </div>
+
+                <a href="tools.html" class="nav-link text-charcoal/70 hover:text-gold transition-colors">Tools</a>
+            </div>
+
+            <div class="lg:hidden">
+                <button id="mobile-menu-button" class="p-2 text-charcoal">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
+
+            <a href="contact.html" class="hidden lg:block border border-charcoal/20 px-6 py-2 text-xs font-bold tracking-widest uppercase bg-charcoal text-white hover:bg-gold hover:border-gold transition-colors">
+                Contact
+            </a>
+        </div>
+        
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-off-white border-t border-charcoal/5 absolute top-20 left-0 w-full overflow-y-auto max-h-[calc(100vh-80px)] shadow-2xl">
+            <div class="px-6 py-8 space-y-6 text-xs font-bold tracking-widest uppercase">
+                <a href="index.html#home" class="block py-2 border-b border-charcoal/5">Home</a>
+                <a href="testimonials.html" class="block py-2 border-b border-charcoal/5">Testimonials</a>
+                
+                <!-- Mobile Accordion Social -->
+                <div class="mobile-accordion">
+                    <button class="accordion-trigger w-full flex justify-between items-center py-2 border-b border-charcoal/5">
+                        Social Media <svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content bg-charcoal/5">
+                        <a href="organic.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Organic</a>
+                        <a href="analytics.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Insights & Analytics</a>
+                        <a href="wellness-case-study.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">1,200% Reach Growth</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Accordion SEO -->
+                <div class="mobile-accordion">
+                    <button class="accordion-trigger w-full flex justify-between items-center py-2 border-b border-charcoal/5">
+                        SEO <svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content bg-charcoal/5">
+                        <div class="px-6 py-3 border-b border-charcoal/5 text-[8px] text-charcoal/40 font-bold uppercase tracking-[0.2em] pointer-events-none">Case Studies</div>
+                        <a href="local-seo.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Local SEO Case Study 1</a>
+                        <a href="seo-case-study-2.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Local SEO Case Study 2</a>
+                        <a href="funnels-ad-copy.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Funnels & Ad Copy</a>
+                        <a href="google-ads.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Google Ads</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Accordion Web Dev -->
+                <div class="mobile-accordion transition-all duration-300">
+                    <button class="accordion-trigger w-full flex justify-between items-center py-2 border-b border-charcoal/5">
+                        Web Development <svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content bg-charcoal/5">
+                        <a href="uiux-coming-soon.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">UI/UX (Coming Soon)</a>
+                        <a href="portfolio-development.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px] text-gold">Websites</a>
+                    </div>
+                </div>
+
+                <a href="tools.html" class="block py-2 border-b border-charcoal/5">Tools</a>
+                
+                <a href="contact.html" class="block py-4 mt-6 text-center bg-charcoal text-white hover:bg-gold transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-32 px-6 max-w-[1000px] mx-auto animate-fade-in">
+
+        <!-- Initial Summary -->
+        <div class="mb-20 text-center">
+            <span class="text-gold font-medium tracking-[0.3em] uppercase text-[10px] block mb-4 italic">The Engineering of Vibe Coding</span>
+            <h1 class="text-4xl md:text-6xl font-serif font-medium leading-tight text-charcoal mb-8">
+                Building a <span class="italic">Digital Identity</span> via AI Collaboration
+            </h1>
+            <p class="font-sans text-charcoal/60 text-lg md:text-xl leading-relaxed max-w-3xl mx-auto border-l-2 border-gold/20 pl-8 text-left italic">
+                This portfolio is more than a showcase of SEO results—it's a demonstration of modern web engineering. I've utilized foundational HTML and CSS principles alongside advanced AI-assisted development ("Vibe Coding") to create a scalable, professional system.
+            </p>
+        </div>
+
+        <!-- The Vision & Strategy Section -->
+        <div class="grid md:grid-cols-2 gap-16 mb-24 items-center">
+            <div class="space-y-8">
+                <h2 class="text-3xl font-serif text-charcoal border-b border-gold/20 pb-4 inline-block">The Vision & strategy</h2>
+                <p class="text-charcoal/80 leading-relaxed text-[15px]">
+                    My strategy was to bridge the gap between technical data metrics and high-end aesthetic design. The goal was to build a site that feels like a premium digital agency while maintaining the simplicity and speed of vanilla components.
+                </p>
+                <div class="p-10 bg-white border border-charcoal/5 rounded-3xl shadow-sm">
+                    <h4 class="text-[10px] text-gold uppercase tracking-[0.2em] font-bold mb-6 italic underline underline-offset-8 decoration-gold/20">Core Objectives</h4>
+                    <ul class="space-y-5 text-[13px] font-medium text-charcoal/70">
+                        <li class="flex items-center gap-3"><div class="w-1.5 h-1.5 rounded-full bg-gold/60"></div> High-fidelity website structure</li>
+                        <li class="flex items-center gap-3"><div class="w-1.5 h-1.5 rounded-full bg-gold/60"></div> Responsive, luxury aesthetic</li>
+                        <li class="flex items-center gap-3"><div class="w-1.5 h-1.5 rounded-full bg-gold/60"></div> Semantic HTML & performant CSS</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Logo Grid Card as per screenshot -->
+            <div class="bg-white rounded-[2rem] shadow-[0_20px_50px_rgba(0,0,0,0.08)] overflow-hidden border border-charcoal/5">
+                <div class="grid grid-cols-2">
+                    <!-- ChatGPT -->
+                    <div class="aspect-square flex items-center justify-center p-10 border-r border-b border-charcoal/5">
+                        <img src="assets/gpt-logo-replacement.png" alt="ChatGPT" class="w-32 h-32 object-contain hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <!-- Gemini -->
+                    <div class="aspect-square flex items-center justify-center p-10 border-b border-charcoal/5">
+                        <img src="assets/gemini-logo.webp" alt="Gemini" class="w-28 h-28 object-contain hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <!-- Claude -->
+                    <div class="aspect-square flex items-center justify-center p-10 border-r border-charcoal/5">
+                        <img src="assets/claude-logo.svg" alt="Claude" class="w-28 h-28 object-contain hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <!-- Antigravity -->
+                    <div class="aspect-square flex items-center justify-center p-10">
+                        <img src="assets/antigravity-logo-replacement.png" alt="Antigravity" class="w-28 h-28 object-contain hover:scale-110 transition-transform duration-500">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- What I Want to Show Clients -->
+        <div class="bg-charcoal text-white p-12 md:p-20 rounded-3xl mb-24 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-gold/5 rounded-bl-full -mr-20 -mt-20"></div>
+            <div class="max-w-2xl mx-auto text-center space-y-8 relative z-10">
+                <h3 class="text-3xl font-serif text-gold italic">Client Perspective</h3>
+                <p class="text-lg leading-relaxed text-white/70 italic">
+                    "When clients view this portfolio, I want them to see a professional who understands not just SEO, but the entire digital ecosystem. By managing the codebase through AI-assisted pair programming, I’ve demonstrated how to build scalable systems that prioritize hierarchy and user intent."
+                </p>
+                <div class="pt-8 grid grid-cols-2 md:grid-cols-4 gap-4 text-[10px] uppercase tracking-[0.2em] font-bold text-white/40">
+                    <div class="p-4 border border-white/5 rounded">Knowledge in Vibe Coding</div>
+                    <div class="p-4 border border-white/5 rounded">Web Structure Expertise</div>
+                    <div class="p-4 border border-white/5 rounded">HTML5/CSS3 Proficiency</div>
+                    <div class="p-4 border border-white/5 rounded">Semantic Engineering</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- The AI Support Ecosystem -->
+        <div class="space-y-12">
+            <div class="text-center">
+                <h2 class="text-3xl font-serif text-charcoal">The AI Collaboration Ecosystem</h2>
+                <p class="text-charcoal/50 text-sm mt-2 font-medium uppercase tracking-widest">Powered by Advanced Agentic Intelligence</p>
+            </div>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Antigravity -->
+                <div class="bg-white p-8 rounded-xl border border-charcoal/5 hover:border-gold/30 transition-all duration-300 group">
+                    <span class="text-gold font-bold text-[10px] uppercase block mb-4">Primary Architect</span>
+                    <h4 class="text-xl font-serif text-charcoal mb-4">Antigravity</h4>
+                    <p class="text-xs text-charcoal/60 leading-relaxed">Managed the core logic, file structure, and implementation of complex UI components.</p>
+                </div>
+                <!-- Gemini -->
+                <div class="bg-white p-8 rounded-xl border border-charcoal/5 hover:border-gold/30 transition-all duration-300 group">
+                    <span class="text-gold font-bold text-[10px] uppercase block mb-4">Analytics & Insight</span>
+                    <h4 class="text-xl font-serif text-charcoal mb-4">Gemini</h4>
+                    <p class="text-xs text-charcoal/60 leading-relaxed">Provided heavy data synthesis and metric alignment for case study accuracy.</p>
+                </div>
+                <!-- Claude -->
+                <div class="bg-white p-8 rounded-xl border border-charcoal/5 hover:border-gold/30 transition-all duration-300 group">
+                    <span class="text-gold font-bold text-[10px] uppercase block mb-4">Editorial Polish</span>
+                    <h4 class="text-xl font-serif text-charcoal mb-4">Claude</h4>
+                    <p class="text-xs text-charcoal/60 leading-relaxed">Refined narrative structure and ensured the 'luxury agency' tone remained consistent.</p>
+                </div>
+                <!-- ChatGPT -->
+                <div class="bg-white p-8 rounded-xl border border-charcoal/5 hover:border-gold/30 transition-all duration-300 group">
+                    <span class="text-gold font-bold text-[10px] uppercase block mb-4">Creative Support</span>
+                    <h4 class="text-xl font-serif text-charcoal mb-4">ChatGPT</h4>
+                    <p class="text-xs text-charcoal/60 leading-relaxed">Assisted in rapid brainstorming and troubleshooting specific CSS interactions.</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-off-white py-20 px-6 border-t border-charcoal/5">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
+            <div class="text-3xl font-serif font-bold tracking-tighter">
+                RH<span class="text-gold">.</span>
+            </div>
+            <div class="flex gap-10 text-xs font-bold tracking-[0.2em] uppercase text-charcoal/60">
+                <a href="#" class="hover:text-gold transition-colors">LinkedIn</a>
+                <a href="#" class="hover:text-gold transition-colors">Twitter</a>
+                <a href="#" class="hover:text-gold transition-colors">Instagram</a>
+            </div>
+            <div class="text-xs text-charcoal/40 font-light">
+                &copy; 2026 ROCHELLE HEMBRA. ALL RIGHTS RESERVED.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        const btn = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+        const triggers = document.querySelectorAll('.accordion-trigger');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        triggers.forEach(trigger => {
+            trigger.addEventListener('click', () => {
+                const parent = trigger.parentElement;
+                parent.classList.toggle('accordion-active');
+            });
+        });
+
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>

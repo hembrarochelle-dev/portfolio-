@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI/UX Design | Coming Soon</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'off-white': '#F9F9F9',
+                        'charcoal': '#1A1A1A',
+                        'gold': '#C5A059',
+                    },
+                    fontFamily: {
+                        'serif': ['"Playfair Display"', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-off-white text-charcoal font-sans min-h-screen flex flex-col items-center justify-center p-6 text-center">
+    <div class="max-w-xl animate-fade-in space-y-8">
+        <a href="index.html" class="text-3xl font-serif font-bold tracking-tighter hover:opacity-80 transition-opacity block mb-12">
+            RH<span class="text-gold">.</span>
+        </a>
+        
+        <span class="text-gold font-medium tracking-[0.3em] uppercase text-[10px] block mb-4 italic">Web Development</span>
+        <h1 class="text-5xl md:text-7xl font-serif font-medium leading-tight">UI/UX Design</h1>
+        <p class="text-charcoal/40 font-serif italic text-2xl pt-4">Coming Soon</p>
+        
+        <div class="w-12 h-px bg-gold/30 mx-auto my-8"></div>
+        
+        <p class="text-charcoal/60 leading-relaxed max-w-md mx-auto">
+            I am currently curating my high-fidelity interface designs and user experience frameworks. This section will feature deep-dives into conversion-focused UI and intuitive UX systems.
+        </p>
+        
+        <div class="pt-12">
+            <a href="index.html" class="inline-block border border-charcoal/20 px-10 py-4 text-[10px] font-bold tracking-[0.2em] uppercase bg-charcoal text-white hover:bg-gold hover:border-gold transition-all duration-500 shadow-xl">
+                Back to Portfolio
+            </a>
+        </div>
+    </div>
+    
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in { animation: fadeIn 1s ease-out forwards; }
+    </style>
+</body>
+</html>

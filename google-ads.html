@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Ads Report | SEO Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'off-white': '#F9F9F9',
+                        'charcoal': '#1A1A1A',
+                        'gold': '#C5A059',
+                    },
+                    fontFamily: {
+                        'serif': ['"Playfair Display"', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #F9F9F9; color: #1A1A1A; }
+        h1, h2, h3, h4, .font-serif { font-family: 'Playfair Display', serif; }
+        .nav-link { position: relative; transition: color 0.3s ease; }
+        .nav-link::after { content: ''; position: absolute; width: 0; height: 1px; bottom: -2px; left: 0; background-color: #C5A059; transition: width 0.3s ease; }
+        .nav-link:hover::after { width: 100%; }
+        .dropdown-menu { opacity: 0; visibility: hidden; transform: translateY(-10px); transition: all 0.3s ease-out; }
+        .group:hover .dropdown-menu { opacity: 1; visibility: visible; transform: translateY(0); }
+        .accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; }
+        .accordion-active .accordion-content { max-height: 500px; }
+    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+</head>
+<body class="min-h-screen text-charcoal selection:bg-gold selection:text-white pt-20" style="background: linear-gradient(to bottom, #F9F9F9 3%, #F0E8D5 100%); background-attachment: fixed;">
+
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 w-full z-50 bg-off-white/80 backdrop-blur-md border-b border-charcoal/5">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-serif font-bold tracking-tighter hover:opacity-80 transition-opacity">
+                RH<span class="text-gold">.</span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center space-x-8 text-xs font-bold tracking-widest uppercase">
+                <a href="index.html#home" class="nav-link text-charcoal/70 hover:text-gold transition-colors">Home</a>
+                <a href="testimonials.html" class="nav-link text-charcoal/70 hover:text-gold transition-colors">Testimonials</a>
+
+                <!-- Social Media Dropdown -->
+                <div class="relative group h-20 flex items-center">
+                    <button class="nav-link text-charcoal/70 hover:text-gold transition-colors flex items-center gap-1">
+                        Social Media <svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="dropdown-menu absolute top-20 left-0 w-48 bg-white border border-charcoal/5 shadow-xl py-4">
+                        <a href="organic.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Organic</a>
+                        <a href="analytics.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Insights & Analytics</a>
+                        <a href="wellness-case-study.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">1,200% Reach Growth</a>
+                    </div>
+                </div>
+
+                <!-- SEO Dropdown -->
+                <div class="relative group h-20 flex items-center">
+                    <button class="nav-link text-charcoal/70 hover:text-gold transition-colors flex items-center gap-1">
+                        SEO <svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="dropdown-menu absolute top-20 left-0 w-56 bg-white border border-charcoal/5 shadow-xl py-4">
+                        <div class="px-6 py-2 text-[8px] text-charcoal/40 font-bold uppercase tracking-[0.2em] pointer-events-none">Case Studies</div>
+                        <a href="local-seo.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Local SEO Case Study 1</a>
+                        <a href="seo-case-study-2.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Local SEO Case Study 2</a>
+                        <a href="funnels-ad-copy.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Funnels & Ad Copy</a>
+                        <a href="google-ads.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Google Ads</a>
+                    </div>
+                </div>
+
+                <!-- Web Dev Dropdown -->
+                <div class="relative group h-20 flex items-center">
+                    <button class="nav-link text-charcoal/70 hover:text-gold transition-colors flex items-center gap-1">
+                        Web Development <svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="dropdown-menu absolute top-20 left-0 w-48 bg-white border border-charcoal/5 shadow-xl py-4">
+                        <a href="uiux-coming-soon.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">UI/UX (Coming Soon)</a>
+                        <a href="portfolio-development.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Websites</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:hidden">
+                <button id="mobile-menu-button" class="p-2 text-charcoal">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
+
+            <a href="contact.html" class="hidden lg:block border border-charcoal/20 px-6 py-2 text-xs font-bold tracking-widest uppercase bg-charcoal text-white hover:bg-gold hover:border-gold transition-colors">
+                Contact
+            </a>
+        </div>
+        
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-off-white border-t border-charcoal/5 absolute top-20 left-0 w-full overflow-y-auto max-h-[calc(100vh-80px)] shadow-2xl">
+            <div class="px-6 py-8 space-y-6 text-xs font-bold tracking-widest uppercase">
+                <a href="index.html#home" class="block py-2 border-b border-charcoal/5">Home</a>
+                <a href="testimonials.html" class="block py-2 border-b border-charcoal/5">Testimonials</a>
+                
+                <!-- Mobile Accordion Social -->
+                <div class="mobile-accordion">
+                    <button class="accordion-trigger w-full flex justify-between items-center py-2 border-b border-charcoal/5">
+                        Social Media <svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content bg-charcoal/5">
+                        <a href="organic.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Organic</a>
+                        <a href="analytics.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Insights & Analytics</a>
+                        <a href="wellness-case-study.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">1,200% Reach Growth</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Accordion SEO -->
+                <div class="mobile-accordion">
+                    <button class="accordion-trigger w-full flex justify-between items-center py-2 border-b border-charcoal/5">
+                        SEO <svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content bg-charcoal/5">
+                        <div class="px-6 py-3 border-b border-charcoal/5 text-[8px] text-charcoal/40 font-bold uppercase tracking-[0.2em] pointer-events-none">Case Studies</div>
+                        <a href="local-seo.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Local SEO Case Study 1</a>
+                        <a href="seo-case-study-2.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Local SEO Case Study 2</a>
+                        <a href="funnels-ad-copy.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Funnels & Ad Copy</a>
+                        <a href="google-ads.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Google Ads</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Accordion Web Dev -->
+                <div class="mobile-accordion">
+                    <button class="accordion-trigger w-full flex justify-between items-center py-2 border-b border-charcoal/5">
+                        Web Development <svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content bg-charcoal/5">
+                        <a href="uiux-coming-soon.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">UI/UX (Coming Soon)</a>
+                        <a href="portfolio-development.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Websites</a>
+                    </div>
+                </div>
+                
+                <a href="contact.html" class="block py-4 mt-6 text-center bg-charcoal text-white hover:bg-gold transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-24 pb-32 px-6 max-w-5xl mx-auto animate-fade-in">
+
+    <!-- Header Section -->
+    <div class="mb-12">
+        <span class="text-gold font-medium tracking-[0.3em] uppercase text-xs block mb-4">LEX-Cloud</span>
+        <h1 class="text-5xl font-serif font-medium leading-tight mb-4 text-charcoal">
+            Google Ads <span class="italic text-gold">Report.</span>
+        </h1>
+        <p class="text-charcoal/60 text-sm">Jul 1, 2025 – Jan 1, 2026 &nbsp;&bull;&nbsp; Campaign: LEX-Cloud &nbsp;&bull;&nbsp; 3 responsive search ads</p>
+    </div>
+
+    <div class="mb-8 p-1 border-b border-charcoal/10">
+        <h2 class="text-[11px] font-bold text-charcoal/40 uppercase tracking-[0.2em]">Campaign totals</h2>
+    </div>
+
+    <!-- Summary Grid -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-16">
+        <!-- Metric Cards -->
+        <div class="bg-white/80 backdrop-blur-md border border-charcoal/5 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow">
+            <div class="text-[10px] text-charcoal/50 uppercase tracking-[0.15em] mb-2 font-bold">Clicks</div>
+            <div class="text-3xl font-serif text-charcoal">7,924</div>
+        </div>
+        <div class="bg-white/80 backdrop-blur-md border border-charcoal/5 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow">
+            <div class="text-[10px] text-charcoal/50 uppercase tracking-[0.15em] mb-2 font-bold">Impressions</div>
+            <div class="text-3xl font-serif text-charcoal">144,767</div>
+        </div>
+        <div class="bg-white/80 backdrop-blur-md border border-gold/30 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow">
+            <div class="text-[10px] text-charcoal/50 uppercase tracking-[0.15em] mb-2 font-bold">CTR</div>
+            <div class="text-3xl font-serif text-[#1D9E75]">5.47%</div>
+        </div>
+        <div class="bg-white/80 backdrop-blur-md border border-charcoal/5 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow">
+            <div class="text-[10px] text-charcoal/50 uppercase tracking-[0.15em] mb-2 font-bold">Avg. CPC</div>
+            <div class="text-3xl font-serif text-charcoal">&#8369;6.73</div>
+        </div>
+        <div class="bg-white/80 backdrop-blur-md border border-charcoal/5 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow">
+            <div class="text-[10px] text-charcoal/50 uppercase tracking-[0.15em] mb-2 font-bold">Total cost</div>
+            <div class="text-3xl font-serif text-charcoal">&#8369;53,303</div>
+        </div>
+        <div class="bg-white/80 backdrop-blur-md border border-gold/30 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow">
+            <div class="text-[10px] text-charcoal/50 uppercase tracking-[0.15em] mb-2 font-bold">Conv. rate</div>
+            <div class="text-3xl font-serif text-[#1D9E75]">63.42%</div>
+        </div>
+        <div class="bg-white/80 backdrop-blur-md border border-charcoal/5 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow">
+            <div class="text-[10px] text-charcoal/50 uppercase tracking-[0.15em] mb-2 font-bold">Conversions</div>
+            <div class="text-3xl font-serif text-charcoal">5,025</div>
+        </div>
+        <div class="bg-white/80 backdrop-blur-md border border-charcoal/5 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow">
+            <div class="text-[10px] text-charcoal/50 uppercase tracking-[0.15em] mb-2 font-bold">Cost / conv.</div>
+            <div class="text-3xl font-serif text-charcoal">&#8369;10.61</div>
+        </div>
+    </div>
+
+    <!-- Chart Card -->
+    <div class="bg-white/90 backdrop-blur-md border border-charcoal/5 rounded-2xl p-8 mb-16 shadow-lg">
+        <h3 class="text-lg font-serif mb-6 text-charcoal">Performance by ad</h3>
+        <div class="flex gap-6 mb-6">
+            <span class="flex items-center text-xs text-charcoal/70"><div class="w-3 h-3 rounded-sm bg-[#378ADD] mr-2"></div>Ad 1</span>
+            <span class="flex items-center text-xs text-charcoal/70"><div class="w-3 h-3 rounded-sm bg-[#1D9E75] mr-2"></div>Ad 2</span>
+            <span class="flex items-center text-xs text-charcoal/70"><div class="w-3 h-3 rounded-sm bg-[#BA7517] mr-2"></div>Ad 3</span>
+        </div>
+        <div class="relative w-full h-64">
+            <canvas id="barChart" role="img" aria-label="Bar chart comparing clicks, impressions divided by 10, and conversions across 3 ads"></canvas>
+        </div>
+    </div>
+
+    <!-- Strategic Narrative -->
+    <div class="font-sans text-left text-charcoal/80 mb-16 px-2 md:px-6 space-y-6 text-[15px] md:text-base leading-relaxed max-w-4xl mx-auto">
+        <p>
+            This Google Ads campaign for LEX-Cloud demonstrates my ability to drive high-efficiency lead generation, achieving a remarkable <strong class="text-charcoal font-semibold">63.42% conversion rate</strong> while maintaining an incredibly low acquisition cost. By strategically optimizing search ads for high-intent categories like certified translation and professional transcription, I successfully generated <strong class="text-charcoal font-semibold">5,025 conversions</strong> from just over <strong class="text-charcoal font-semibold">7,900 clicks</strong>. This proves my capability to not only drive traffic but to ensure that traffic consists of qualified prospects ready to take immediate action, resulting in a cost-per-conversion of only <strong class="text-charcoal font-semibold">₱10.61</strong>.
+        </p>
+        <p>
+            For you, these results represent a major competitive advantage: the ability to scale a business rapidly without wasting marketing spend. By identifying and doubling down on high-performing assets—such as <strong class="text-charcoal font-semibold">Ad 3</strong>, which alone contributed over <strong class="text-charcoal font-semibold">2,000 conversions</strong> with a <strong class="text-charcoal font-semibold">5.74% click-through rate</strong>—I provide a data-backed roadmap for sustainable growth. Hiring me means bringing on a strategist who views every peso of your budget through the lens of ROI, ensuring your brand dominates its niche with the same surgical precision and high-volume success seen in this campaign.
+        </p>
+    </div>
+
+    <div class="mb-8 p-1 border-b border-charcoal/10">
+        <h2 class="text-[11px] font-bold text-charcoal/40 uppercase tracking-[0.2em]">Individual ads</h2>
+    </div>
+
+    <!-- Ad 1 Card -->
+    <div class="bg-white/90 backdrop-blur-md border border-charcoal/5 rounded-2xl p-8 mb-8 shadow-sm">
+        <div class="flex justify-between items-center mb-6">
+            <h3 class="text-xl font-serif font-medium text-charcoal">Ad 1</h3>
+            <div class="flex gap-2">
+                <span class="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#EAF3DE] text-[#3B6D11]">Enabled</span>
+                <span class="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#E1F5EE] text-[#0F6E56]">Good</span>
+            </div>
+        </div>
+        
+        <!-- Google Ad Visual Preview -->
+        <div class="bg-[#F8F9FA] rounded-xl border border-charcoal/10 p-5 mb-8 shadow-inner">
+            <div class="text-[11px] text-[#202124] mb-1 font-bold flex items-center gap-2">
+                <span class="font-black">Sponsored</span> &bull; ph.lexcode.com › lexcloud
+            </div>
+            <div class="text-xl text-[#1a0dab] mb-2 hover:underline cursor-pointer" style="font-family: Arial, sans-serif;">
+                LEX-Cloud &middot; Certified Translation &middot; Power Point Translate
+            </div>
+            <div class="text-sm text-[#4d5156]" style="font-family: Arial, sans-serif;">
+                Experience accurate and reliable translation of the utmost quality. Request A Quote For Professional Transcription Services.
+            </div>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">Clicks</div><div class="text-lg font-serif">2,463</div></div>
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">Impressions</div><div class="text-lg font-serif">45,845</div></div>
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">CTR</div><div class="text-lg font-serif text-charcoal">5.37%</div></div>
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">Avg. CPC</div><div class="text-lg font-serif">&#8369;7.01</div></div>
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">Cost</div><div class="text-lg font-serif">&#8369;17,271</div></div>
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">Conv. rate</div><div class="text-lg font-serif text-[#1D9E75]">65.52%</div></div>
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">Conversions</div><div class="text-lg font-serif">1,614</div></div>
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">Cost / conv.</div><div class="text-lg font-serif">&#8369;10.70</div></div>
+        </div>
+    </div>
+
+    <!-- Ad 2 Card -->
+    <div class="bg-white/90 backdrop-blur-md border border-charcoal/5 rounded-2xl p-8 mb-8 shadow-sm">
+        <div class="flex justify-between items-center mb-6">
+            <h3 class="text-xl font-serif font-medium text-charcoal">Ad 2</h3>
+            <div class="flex gap-2">
+                <span class="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#EAF3DE] text-[#3B6D11]">Enabled</span>
+                <span class="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#FFF3CD] text-[#856404]">Average</span>
+            </div>
+        </div>
+        
+        <div class="bg-[#F8F9FA] rounded-xl border border-charcoal/10 p-5 mb-8 shadow-inner">
+            <div class="text-[11px] text-[#202124] mb-1 font-bold flex items-center gap-2">
+                <span class="font-black">Sponsored</span> &bull; ph.lexcode.com › lexcloud
+            </div>
+            <div class="text-xl text-[#1a0dab] mb-2 hover:underline cursor-pointer" style="font-family: Arial, sans-serif;">
+                Instant Document Translation &middot; Translate Documents Instantly
+            </div>
+            <div class="text-sm text-[#4d5156]" style="font-family: Arial, sans-serif;">
+                Get an Instant Quotation on your document translation needs. NBI Clearance, PSA Birth Certificate, Apostille, Diploma, Form 137, and other documents.
+            </div>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">Clicks</div><div class="text-lg font-serif">2,231</div></div>
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">Impressions</div><div class="text-lg font-serif">42,661</div></div>
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">CTR</div><div class="text-lg font-serif text-charcoal">5.23%</div></div>
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">Avg. CPC</div><div class="text-lg font-serif">&#8369;5.74</div></div>
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">Cost</div><div class="text-lg font-serif">&#8369;12,806</div></div>
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">Conv. rate</div><div class="text-lg font-serif text-charcoal">55.69%</div></div>
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">Conversions</div><div class="text-lg font-serif">1,242</div></div>
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">Cost / conv.</div><div class="text-lg font-serif">&#8369;10.31</div></div>
+        </div>
+    </div>
+    
+    <!-- Ad 3 Card -->
+    <div class="bg-white/90 backdrop-blur-md border border-charcoal/5 rounded-2xl p-8 mb-8 shadow-sm">
+        <div class="flex justify-between items-center mb-6">
+            <h3 class="text-xl font-serif font-medium text-charcoal">Ad 3</h3>
+            <div class="flex gap-2">
+                <span class="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#EAF3DE] text-[#3B6D11]">Enabled</span>
+                <span class="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#E1F5EE] text-[#0F6E56]">Good</span>
+            </div>
+        </div>
+        
+        <div class="bg-[#F8F9FA] rounded-xl border border-charcoal/10 p-5 mb-8 shadow-inner">
+            <div class="text-[11px] text-[#202124] mb-1 font-bold flex items-center gap-2">
+                <span class="font-black">Sponsored</span> &bull; ph.lexcode.com › lexcloud
+            </div>
+            <div class="text-xl text-[#1a0dab] mb-2 hover:underline cursor-pointer" style="font-family: Arial, sans-serif;">
+                LEX-Cloud &middot; Certified Translation &middot; Fast Delivery
+            </div>
+            <div class="text-sm text-[#4d5156]" style="font-family: Arial, sans-serif;">
+                Say goodbye to delays — get fast, certified translations with just a few clicks. From upload to delivery, experience fast, accurate, and certified translations.
+            </div>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">Clicks</div><div class="text-lg font-serif">3,230</div></div>
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">Impressions</div><div class="text-lg font-serif">56,261</div></div>
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">CTR</div><div class="text-lg font-serif text-charcoal">5.74%</div></div>
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">Avg. CPC</div><div class="text-lg font-serif">&#8369;7.19</div></div>
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">Cost</div><div class="text-lg font-serif">&#8369;23,226</div></div>
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">Conv. rate</div><div class="text-lg font-serif text-[#1D9E75]">67.15%</div></div>
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">Conversions</div><div class="text-lg font-serif">2,169</div></div>
+            <div><div class="text-[10px] text-charcoal/40 uppercase tracking-widest font-bold mb-1">Cost / conv.</div><div class="text-lg font-serif">&#8369;10.71</div></div>
+        </div>
+    </div>
+
+
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const ctx = document.getElementById('barChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['Clicks', 'Impressions (÷10)', 'Conversions'],
+                datasets: [
+                    { label: 'Ad 1', data: [2463, 4585, 1614], backgroundColor: '#378ADD', borderRadius: 4 },
+                    { label: 'Ad 2', data: [2231, 4266, 1242], backgroundColor: '#1D9E75', borderRadius: 4 },
+                    { label: 'Ad 3', data: [3230, 5626, 2169], backgroundColor: '#BA7517', borderRadius: 4 }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { display: false } },
+                scales: {
+                    x: { 
+                        grid: { display: false },
+                        ticks: { font: { family: 'Inter', size: 12 }, color: '#1A1A1A' }
+                    },
+                    y: { 
+                        border: { display: false },
+                        ticks: { font: { family: 'Inter', size: 11 }, color: '#666' } 
+                    }
+                }
+            }
+        });
+    });
+    </script>
+</main>
+
+
+    <!-- Footer -->
+    <footer class="bg-off-white py-20 px-6 border-t border-charcoal/5">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
+            <div class="text-3xl font-serif font-bold tracking-tighter">
+                RH<span class="text-gold">.</span>
+            </div>
+            <div class="flex gap-10 text-xs font-bold tracking-[0.2em] uppercase text-charcoal/60">
+                <a href="#" class="hover:text-gold transition-colors">LinkedIn</a>
+                <a href="#" class="hover:text-gold transition-colors">Twitter</a>
+                <a href="#" class="hover:text-gold transition-colors">Instagram</a>
+            </div>
+            <div class="text-xs text-charcoal/40 font-light">
+                &copy; 2026 ROCHELLE HEMBRA. ALL RIGHTS RESERVED.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        const btn = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+        const triggers = document.querySelectorAll('.accordion-trigger');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        triggers.forEach(trigger => {
+            trigger.addEventListener('click', () => {
+                const parent = trigger.parentElement;
+                parent.classList.toggle('accordion-active');
+            });
+        });
+
+        // Close menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+
+</body>
+</html>

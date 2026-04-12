@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1,200% Reach Growth | Elite Wellness Case Study</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'off-white': '#F9F9F9',
+                        'charcoal': '#1A1A1A',
+                        'gold': '#C5A059',
+                    },
+                    fontFamily: {
+                        'serif': ['"Playfair Display"', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #F9F9F9; color: #1A1A1A; }
+        h1, h2, h3, h4, .font-serif { font-family: 'Playfair Display', serif; }
+        .nav-link { position: relative; transition: color 0.3s ease; }
+        .nav-link::after { content: ''; position: absolute; width: 0; height: 1px; bottom: -2px; left: 0; background-color: #C5A059; transition: width 0.3s ease; }
+        .nav-link:hover::after { width: 100%; }
+        .dropdown-menu { opacity: 0; visibility: hidden; transform: translateY(-10px); transition: all 0.3s ease-out; }
+        .group:hover .dropdown-menu { opacity: 1; visibility: visible; transform: translateY(0); }
+        .accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; }
+        .accordion-active .accordion-content { max-height: 500px; }
+    </style>
+</head>
+<body class="min-h-screen text-charcoal selection:bg-gold selection:text-white pt-20" style="background: linear-gradient(to bottom, #F9F9F9 3%, #F0E8D5 100%); background-attachment: fixed;">
+
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 w-full z-50 bg-off-white/80 backdrop-blur-md border-b border-charcoal/5">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-serif font-bold tracking-tighter hover:opacity-80 transition-opacity">
+                RH<span class="text-gold">.</span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center space-x-8 text-xs font-bold tracking-widest uppercase">
+                <a href="index.html#home" class="nav-link text-charcoal/70 hover:text-gold transition-colors">Home</a>
+                <a href="testimonials.html" class="nav-link text-charcoal/70 hover:text-gold transition-colors">Testimonials</a>
+
+                <!-- Social Media Dropdown -->
+                <div class="relative group h-20 flex items-center">
+                    <button class="nav-link text-gold font-extrabold flex items-center gap-1">
+                        Social Media <svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="dropdown-menu absolute top-20 left-0 w-48 bg-white border border-charcoal/5 shadow-xl py-4">
+                        <a href="organic.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Organic</a>
+                        <a href="analytics.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Insights & Analytics</a>
+                        <a href="wellness-case-study.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors text-gold font-bold">1,200% Reach Growth</a>
+                    </div>
+                </div>
+
+                <!-- SEO Dropdown -->
+                <div class="relative group h-20 flex items-center">
+                    <button class="nav-link text-charcoal/70 hover:text-gold transition-colors flex items-center gap-1">
+                        SEO <svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="dropdown-menu absolute top-20 left-0 w-56 bg-white border border-charcoal/5 shadow-xl py-4">
+                        <div class="px-6 py-2 text-[8px] text-charcoal/40 font-bold uppercase tracking-[0.2em] pointer-events-none">Case Studies</div>
+                        <a href="local-seo.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Local SEO Case Study 1</a>
+                        <a href="seo-case-study-2.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Local SEO Case Study 2</a>
+                        <a href="funnels-ad-copy.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Funnels & Ad Copy</a>
+                        <a href="google-ads.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Google Ads</a>
+                    </div>
+                </div>
+
+                <!-- Web Dev Dropdown -->
+                <div class="relative group h-20 flex items-center">
+                    <button class="nav-link text-charcoal/70 hover:text-gold transition-colors flex items-center gap-1">
+                        Web Development <svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="dropdown-menu absolute top-20 left-0 w-48 bg-white border border-charcoal/5 shadow-xl py-4">
+                        <a href="uiux-coming-soon.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">UI/UX (Coming Soon)</a>
+                        <a href="portfolio-development.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Websites</a>
+                    </div>
+                </div>
+
+                <a href="tools.html" class="nav-link text-charcoal/70 hover:text-gold transition-colors">Tools</a>
+            </div>
+
+            <div class="lg:hidden">
+                <button id="mobile-menu-button" class="p-2 text-charcoal">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
+
+            <a href="contact.html" class="hidden lg:block border border-charcoal/20 px-6 py-2 text-xs font-bold tracking-widest uppercase bg-charcoal text-white hover:bg-gold hover:border-gold transition-colors">
+                Contact
+            </a>
+        </div>
+        
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-off-white border-t border-charcoal/5 absolute top-20 left-0 w-full overflow-y-auto max-h-[calc(100vh-80px)] shadow-2xl">
+            <div class="px-6 py-8 space-y-6 text-xs font-bold tracking-widest uppercase">
+                <a href="index.html#home" class="block py-2 border-b border-charcoal/5">Home</a>
+                <a href="testimonials.html" class="block py-2 border-b border-charcoal/5">Testimonials</a>
+                
+                <!-- Mobile Accordion Social -->
+                <div class="mobile-accordion">
+                    <button class="accordion-trigger w-full flex justify-between items-center py-2 border-b border-charcoal/5">
+                        Social Media <svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content bg-charcoal/5">
+                        <a href="organic.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Organic</a>
+                        <a href="analytics.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Insights & Analytics</a>
+                        <a href="wellness-case-study.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px] text-gold">1,200% Reach Growth</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Accordion SEO -->
+                <div class="mobile-accordion">
+                    <button class="accordion-trigger w-full flex justify-between items-center py-2 border-b border-charcoal/5">
+                        SEO <svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content bg-charcoal/5">
+                        <div class="px-6 py-3 border-b border-charcoal/5 text-[8px] text-charcoal/40 font-bold uppercase tracking-[0.2em] pointer-events-none">Case Studies</div>
+                        <a href="local-seo.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Local SEO Case Study 1</a>
+                        <a href="seo-case-study-2.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Local SEO Case Study 2</a>
+                        <a href="funnels-ad-copy.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Funnels & Ad Copy</a>
+                        <a href="google-ads.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Google Ads</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Accordion Web Dev -->
+                <div class="mobile-accordion">
+                    <button class="accordion-trigger w-full flex justify-between items-center py-2 border-b border-charcoal/5">
+                        Web Development <svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content bg-charcoal/5">
+                        <a href="uiux-coming-soon.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">UI/UX (Coming Soon)</a>
+                        <a href="portfolio-development.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Websites</a>
+                    </div>
+                </div>
+
+                <a href="tools.html" class="block py-2 border-b border-charcoal/5">Tools</a>
+                
+                <a href="contact.html" class="block py-4 mt-6 text-center bg-charcoal text-white hover:bg-gold transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-32 px-6 max-w-[900px] mx-auto animate-fade-in">
+        
+        <!-- Header Section -->
+        <div class="mb-16 text-center">
+            <span class="text-gold font-medium tracking-[0.3em] uppercase text-[10px] block mb-4 italic">Social Media Case Study</span>
+            <h1 class="text-4xl md:text-5xl font-serif font-medium leading-tight text-charcoal mb-8">
+                From Boosted Posts to Smart Campaigns: <span class="italic text-gold block mt-2">1,200% Reach Growth in 90 Days</span>
+            </h1>
+        </div>
+
+        <!-- Executive Summary -->
+        <section class="mb-20">
+            <h2 class="text-2xl font-serif text-charcoal mb-6 flex items-center gap-3">
+                <span class="text-gold italic">01.</span> Executive Summary
+            </h2>
+            <div class="bg-white p-8 md:p-12 rounded-3xl border border-charcoal/5 shadow-sm space-y-6">
+                <p class="text-charcoal/80 leading-relaxed text-lg italic">
+                    I took over marketing for **Elite Wellness Clinics (Cedar Rapids, Iowa) on January 28, 2025**. The team was spending significant budget on boosted posts with no clear goals, resulting in **zero conversions for over a year**. By implementing a strategic overhaul, we increased impressions by an average of **52.7% across Facebook and Instagram combined**.
+                </p>
+            </div>
+        </section>
+
+        <!-- The Challenge -->
+        <section class="mb-20">
+            <h2 class="text-2xl font-serif text-charcoal mb-6 flex items-center gap-3">
+                <span class="text-gold italic">02.</span> The Challenge
+            </h2>
+            <div class="space-y-8">
+                <div class="bg-charcoal/5 p-8 rounded-2xl border-l-4 border-charcoal">
+                    <h3 class="text-gold font-bold uppercase tracking-widest text-[10px] mb-4">BEFORE</h3>
+                    <p class="text-charcoal/80 leading-relaxed">
+                        Previous efforts relied on boosted reels and posts that were frequently rejected or highly inefficient—at one point spending **almost $7 per like/follow**. The clinic lacked great content, didn't understand campaign objectives, and had no clear budget allocation strategy.
+                    </p>
+                </div>
+                
+                <div class="mt-8">
+                    <img src="assets/elitewellness-1.jpg" alt="Before Campaign Stats" class="w-full rounded-xl shadow-lg border border-charcoal/5">
+                </div>
+            </div>
+        </section>
+
+        <!-- The Solution -->
+        <section class="mb-20">
+            <h2 class="text-2xl font-serif text-charcoal mb-6 flex items-center gap-3">
+                <span class="text-gold italic">03.</span> The Solution (The Pillars)
+            </h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-2xl border border-charcoal/5 hover:border-gold/30 transition-all group">
+                    <h4 class="text-gold font-bold uppercase tracking-widest text-[10px] mb-3 group-hover:underline decoration-gold/30">Pillar A</h4>
+                    <h3 class="text-xl font-serif mb-4">Campaign Overhaul</h3>
+                    <p class="text-sm text-charcoal/60 leading-relaxed">
+                        Replaced boosted posts with lead generation and conversion campaigns aligned with the primary goal of capturing leads.
+                    </p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl border border-charcoal/5 hover:border-gold/30 transition-all group">
+                    <h4 class="text-gold font-bold uppercase tracking-widest text-[10px] mb-3 group-hover:underline decoration-gold/30">Pillar B</h4>
+                    <h3 class="text-xl font-serif mb-4">Advanced Targeting</h3>
+                    <p class="text-sm text-charcoal/60 leading-relaxed">
+                        Utilized a client list to create custom audiences, installed API keys for website visitor tracking, and developed lookalike audiences to reach fresh prospects.
+                    </p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl border border-charcoal/5 hover:border-gold/30 transition-all group">
+                    <h4 class="text-gold font-bold uppercase tracking-widest text-[10px] mb-3 group-hover:underline decoration-gold/30">Pillar C</h4>
+                    <h3 class="text-xl font-serif mb-4">High-Impact Offers</h3>
+                    <p class="text-sm text-charcoal/60 leading-relaxed">
+                        Developed a free lead magnet to drive high-value database growth.
+                    </p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl border border-charcoal/5 hover:border-gold/30 transition-all group">
+                    <h4 class="text-gold font-bold uppercase tracking-widest text-[10px] mb-3 group-hover:underline decoration-gold/30">Pillar D</h4>
+                    <h3 class="text-xl font-serif mb-4">Smarter Budgeting</h3>
+                    <p class="text-sm text-charcoal/60 leading-relaxed">
+                        Diverted funds from vanity boosts to a targeted lead gen campaign.
+                    </p>
+                </div>
+            </div>
+
+            <div class="mt-12 bg-gold/5 p-8 rounded-2xl border border-gold/20">
+                <h3 class="text-gold font-bold uppercase tracking-widest text-[10px] mb-4 text-center">AFTER OVERHAUL</h3>
+                <img src="assets/elitewellness-2.jpg" alt="After Campaign Performance" class="w-full rounded-xl shadow-lg border border-charcoal/5">
+            </div>
+        </section>
+
+        <!-- The Results -->
+        <section class="mb-20">
+            <h2 class="text-2xl font-serif text-charcoal mb-10 flex items-center gap-3">
+                <span class="text-gold italic">04.</span> The Results
+            </h2>
+            
+            <div class="grid md:grid-cols-3 gap-8 text-center mb-16">
+                <div class="p-8 bg-white border border-charcoal/5 rounded-3xl shadow-sm">
+                    <h4 class="text-gold font-bold uppercase tracking-widest text-[10px] mb-2">Cost Per Lead</h4>
+                    <span class="text-3xl font-serif text-charcoal">$10.00</span>
+                    <p class="text-[9px] text-charcoal/40 mt-2">7x lower than benchmark</p>
+                </div>
+                <div class="p-8 bg-white border border-charcoal/5 rounded-3xl shadow-sm">
+                    <h4 class="text-gold font-bold uppercase tracking-widest text-[10px] mb-2">New Leads</h4>
+                    <span class="text-3xl font-serif text-charcoal">40</span>
+                    <p class="text-[9px] text-charcoal/40 mt-2">From March campaign</p>
+                </div>
+                <div class="p-8 bg-white border border-charcoal/5 rounded-3xl shadow-sm">
+                    <h4 class="text-gold font-bold uppercase tracking-widest text-[10px] mb-2">Efficiency</h4>
+                    <span class="text-3xl font-serif text-charcoal">700%</span>
+                    <p class="text-[9px] text-charcoal/40 mt-2">Over 2021 benchmark</p>
+                </div>
+            </div>
+
+            <div class="space-y-6 text-charcoal/80 leading-relaxed max-w-2xl mx-auto mb-16">
+                <p>
+                    <strong class="text-charcoal block mb-1">Efficiency:</strong>
+                    A March lead gen campaign spent **$399.60** and generated **40 leads**.
+                </p>
+                <p>
+                    <strong class="text-charcoal block mb-1">ROI:</strong>
+                    Our cost per lead was **$10**, which is **7x better** than the 2021 industry benchmark of $70 for the Diet & Weight Loss niche.
+                </p>
+                <p>
+                    <strong class="text-charcoal block mb-1">Reach:</strong>
+                    By switching to Awareness ad campaigns via Meta Ads Manager, we achieved massive growth in visibility and gained over **50 followers** as a secondary benefit.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <img src="assets/elitewellness-3.jpg" alt="Results Graph A" class="w-full rounded-xl shadow-lg border border-charcoal/5">
+                <img src="assets/elitewellness-4.jpg" alt="Results Graph B" class="w-full rounded-xl shadow-lg border border-charcoal/5">
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-off-white py-20 px-6 border-t border-charcoal/5">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
+            <div class="text-3xl font-serif font-bold tracking-tighter">
+                RH<span class="text-gold">.</span>
+            </div>
+            <div class="flex gap-10 text-xs font-bold tracking-[0.2em] uppercase text-charcoal/60">
+                <a href="#" class="hover:text-gold transition-colors">LinkedIn</a>
+                <a href="#" class="hover:text-gold transition-colors">Twitter</a>
+                <a href="#" class="hover:text-gold transition-colors">Instagram</a>
+            </div>
+            <div class="text-xs text-charcoal/40 font-light">
+                &copy; 2026 ROCHELLE HEMBRA. ALL RIGHTS RESERVED.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        const btn = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+        const triggers = document.querySelectorAll('.accordion-trigger');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        triggers.forEach(trigger => {
+            trigger.addEventListener('click', () => {
+                const parent = trigger.parentElement;
+                parent.classList.toggle('accordion-active');
+            });
+        });
+
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>

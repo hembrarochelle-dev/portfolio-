@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tools & Tech Stack | Marketing & SEO Associate</title>
+    <meta name="description" content="A comprehensive directory of the professional tech stack and tools used for SEO, marketing, and web development.">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'off-white': '#F9F9F9',
+                        'charcoal': '#1A1A1A',
+                        'gold': '#C5A059',
+                        'whitesmoke': '#F5F5F5',
+                    },
+                    fontFamily: {
+                        'serif': ['"Playfair Display"', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #F9F9F9; color: #1A1A1A; }
+        h1, h2, h3, h4, .font-serif { font-family: 'Playfair Display', serif; }
+        .nav-link { position: relative; transition: color 0.3s ease; }
+        .nav-link::after { content: ''; position: absolute; width: 0; height: 1px; bottom: -2px; left: 0; background-color: #C5A059; transition: width 0.3s ease; }
+        .nav-link:hover::after { width: 100%; }
+        
+        .glass-card {
+            background: rgba(245, 245, 245, 0.7); /* whitesmoke with transparency */
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(26, 26, 26, 0.05);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(197, 160, 89, 0.3);
+            box-shadow: 0 10px 30px rgba(197, 160, 89, 0.1);
+        }
+        .dropdown-menu { opacity: 0; visibility: hidden; transform: translateY(-10px); transition: all 0.3s ease-out; }
+        .group:hover .dropdown-menu { opacity: 1; visibility: visible; transform: translateY(0); }
+        .accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; }
+        .accordion-active .accordion-content { max-height: 500px; }
+    </style>
+</head>
+<body class="bg-off-white text-charcoal selection:bg-gold selection:text-white pt-20">
+
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 w-full z-50 bg-off-white/80 backdrop-blur-md border-b border-charcoal/5">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-serif font-bold tracking-tighter hover:opacity-80 transition-opacity">
+                RH<span class="text-gold">.</span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center space-x-8 text-xs font-bold tracking-widest uppercase">
+                <a href="index.html#home" class="nav-link text-charcoal/70 hover:text-gold transition-colors">Home</a>
+                <a href="testimonials.html" class="nav-link text-charcoal/70 hover:text-gold transition-colors">Testimonials</a>
+
+                <!-- Social Media Dropdown -->
+                <div class="relative group h-20 flex items-center">
+                    <button class="nav-link text-charcoal/70 hover:text-gold transition-colors flex items-center gap-1">
+                        Social Media <svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="dropdown-menu absolute top-20 left-0 w-48 bg-white border border-charcoal/5 shadow-xl py-4">
+                        <a href="organic.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Organic</a>
+                        <a href="analytics.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Insights & Analytics</a>
+                        <a href="wellness-case-study.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">1,200% Reach Growth</a>
+                    </div>
+                </div>
+
+                <!-- SEO Dropdown -->
+                <div class="relative group h-20 flex items-center">
+                    <button class="nav-link text-charcoal/70 hover:text-gold transition-colors flex items-center gap-1">
+                        SEO <svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="dropdown-menu absolute top-20 left-0 w-56 bg-white border border-charcoal/5 shadow-xl py-4">
+                        <div class="px-6 py-2 text-[8px] text-charcoal/40 font-bold uppercase tracking-[0.2em] pointer-events-none">Case Studies</div>
+                        <a href="local-seo.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Local SEO Case Study 1</a>
+                        <a href="seo-case-study-2.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Local SEO Case Study 2</a>
+                        <a href="funnels-ad-copy.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Funnels & Ad Copy</a>
+                        <a href="google-ads.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Google Ads</a>
+                    </div>
+                </div>
+
+                <!-- Web Development Dropdown -->
+                <div class="relative group h-20 flex items-center">
+                    <button class="nav-link text-charcoal/70 hover:text-gold transition-colors flex items-center gap-1">
+                        Web Development <svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="dropdown-menu absolute top-20 left-0 w-48 bg-white border border-charcoal/5 shadow-xl py-4">
+                        <a href="uiux-coming-soon.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">UI/UX (Coming Soon)</a>
+                        <a href="portfolio-development.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Websites</a>
+                    </div>
+                </div>
+
+                <a href="tools.html" class="nav-link text-gold font-bold transition-colors">Tools</a>
+            </div>
+
+            <div class="lg:hidden">
+                <button id="mobile-menu-button" class="p-2 text-charcoal">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
+
+            <a href="contact.html" class="hidden lg:block border border-charcoal/20 px-6 py-2 text-xs font-bold tracking-widest uppercase hover:bg-charcoal hover:text-white transition-colors">
+                Contact
+            </a>
+        </div>
+        
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-off-white border-t border-charcoal/5 absolute top-20 left-0 w-full overflow-y-auto max-h-[calc(100vh-80px)] shadow-2xl">
+            <div class="px-6 py-8 space-y-6 text-xs font-bold tracking-widest uppercase">
+                <a href="index.html#home" class="block py-2 border-b border-charcoal/5">Home</a>
+                <a href="testimonials.html" class="block py-2 border-b border-charcoal/5">Testimonials</a>
+                
+                <!-- Mobile Accordion Social -->
+                <div class="mobile-accordion">
+                    <button class="accordion-trigger w-full flex justify-between items-center py-2 border-b border-charcoal/5">
+                        Social Media <svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content bg-charcoal/5">
+                        <a href="organic.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Organic</a>
+                        <a href="analytics.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Insights & Analytics</a>
+                        <a href="wellness-case-study.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">1,200% Reach Growth</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Accordion SEO -->
+                <div class="mobile-accordion">
+                    <button class="accordion-trigger w-full flex justify-between items-center py-2 border-b border-charcoal/5">
+                        SEO <svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content bg-charcoal/5">
+                        <div class="px-6 py-3 border-b border-charcoal/5 text-[8px] text-charcoal/40 font-bold uppercase tracking-[0.2em] pointer-events-none">Case Studies</div>
+                        <a href="local-seo.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Local SEO Case Study 1</a>
+                        <a href="seo-case-study-2.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Local SEO Case Study 2</a>
+                        <a href="funnels-ad-copy.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Funnels & Ad Copy</a>
+                        <a href="google-ads.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Google Ads</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Accordion Web Dev -->
+                <div class="mobile-accordion">
+                    <button class="accordion-trigger w-full flex justify-between items-center py-2 border-b border-charcoal/5">
+                        Web Development <svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content bg-charcoal/5">
+                        <a href="uiux-coming-soon.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">UI/UX (Coming Soon)</a>
+                        <a href="portfolio-development.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Websites</a>
+                    </div>
+                </div>
+
+                <a href="tools.html" class="block py-2 border-b border-charcoal/5 text-gold">Tools</a>
+                
+                <a href="contact.html" class="block py-4 mt-6 text-center bg-charcoal text-white hover:bg-gold transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-24 px-6">
+        <div class="max-w-[1100px] mx-auto animate-fade-in">
+            
+            <!-- Header -->
+            <div class="text-center mb-20">
+                <span class="text-gold font-medium tracking-[0.3em] uppercase text-sm block mb-4">Strategic Architecture</span>
+                <h1 class="text-5xl md:text-7xl font-serif font-medium leading-tight mb-6 text-charcoal">
+                    Tools & <span class="italic text-gold">Tech Stack.</span>
+                </h1>
+                <p class="text-charcoal/60 text-lg md:text-xl font-light max-w-2xl mx-auto italic">
+                    An elegant directory of the infrastructure and creative ecosystems driving my strategic output.
+                </p>
+            </div>
+
+            <!-- Category 1: Creative & Content Design -->
+            <section class="mb-20">
+                <div class="flex items-center gap-4 mb-8">
+                    <h2 class="text-2xl font-serif text-charcoal">Creative & Content Design</h2>
+                    <div class="flex-grow h-px bg-charcoal/10"></div>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-5">
+                    <!-- Figma -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/figma/C5A059" class="w-6 h-6 object-contain filter group-hover:grayscale-0 transition-all duration-300" alt="Figma">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Figma</span>
+                    </div>
+                    <!-- Canva Pro -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/canva/C5A059" class="w-6 h-6 object-contain filter" alt="Canva Pro">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Canva Pro</span>
+                    </div>
+                    <!-- Undraw.co -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://logo.clearbit.com/undraw.co" class="w-6 h-6 object-contain" alt="Undraw.co" onerror="this.src='https://undraw.co/favicon.ico'">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Undraw.co</span>
+                    </div>
+                    <!-- Animator -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <div class="w-6 h-6 flex items-center justify-center bg-gold/10 rounded-full">
+                            <svg class="w-3 h-3 text-gold" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+                        </div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Animator</span>
+                    </div>
+                    <!-- Capcut -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/capcut/C5A059" class="w-6 h-6 object-contain" alt="Capcut">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Capcut</span>
+                    </div>
+                    <!-- Photoshop -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/adobephotoshop/C5A059" class="w-6 h-6 object-contain" alt="Photoshop">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Photoshop</span>
+                    </div>
+                    <!-- Descript -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/descript/C5A059" class="w-6 h-6 object-contain" alt="Descript">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Descript</span>
+                    </div>
+                    <!-- Slidesgo -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://logo.clearbit.com/slidesgo.com" class="w-6 h-6 object-contain" alt="Slidesgo" onerror="this.src='https://www.google.com/s2/favicons?sz=64&domain=slidesgo.com'">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Slidesgo</span>
+                    </div>
+                    <!-- HeyGen AI -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://logo.clearbit.com/heygen.com" class="w-6 h-6 object-contain" alt="HeyGen AI" onerror="this.src='https://www.google.com/s2/favicons?sz=64&domain=heygen.com'">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">HeyGen AI</span>
+                    </div>
+                    <!-- Elevenlabs -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/elevenlabs/C5A059" class="w-6 h-6 object-contain" alt="Elevenlabs">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Elevenlabs</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Category 2: SEO & Web Infrastructure -->
+            <section class="mb-20">
+                <div class="flex items-center gap-4 mb-8">
+                    <h2 class="text-2xl font-serif text-charcoal">SEO & Web Infrastructure</h2>
+                    <div class="flex-grow h-px bg-charcoal/10"></div>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-5">
+                    <!-- Semrush -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/semrush/C5A059" class="w-6 h-6 object-contain" alt="Semrush">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Semrush</span>
+                    </div>
+                    <!-- Ahrefs -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/ahrefs/C5A059" class="w-6 h-6 object-contain" alt="Ahrefs">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Ahrefs</span>
+                    </div>
+                    <!-- Ubersuggest -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://logo.clearbit.com/neilpatel.com" class="w-6 h-6 object-contain" alt="Ubersuggest" onerror="this.src='https://www.google.com/s2/favicons?sz=64&domain=neilpatel.com'">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Ubersuggest</span>
+                    </div>
+                    <!-- Screaming Frog -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://logo.clearbit.com/screamingfrog.co.uk" class="w-6 h-6 object-contain" alt="Screaming Frog" onerror="this.src='https://www.google.com/s2/favicons?sz=64&domain=screamingfrog.co.uk'">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Screaming Frog</span>
+                    </div>
+                    <!-- Google Analytics 4 -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/googleanalytics/C5A059" class="w-6 h-6 object-contain" alt="GA4">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">GA4</span>
+                    </div>
+                    <!-- Google Tag Manager -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/googletagmanager/C5A059" class="w-6 h-6 object-contain" alt="GTM">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">GTM</span>
+                    </div>
+                    <!-- Google Search Console -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/googlesearchconsole/C5A059" class="w-6 h-6 object-contain" alt="Search Console">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">GSC</span>
+                    </div>
+                    <!-- Wix -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/wix/C5A059" class="w-6 h-6 object-contain" alt="Wix">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Wix</span>
+                    </div>
+                    <!-- WordPress -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/wordpress/C5A059" class="w-6 h-6 object-contain" alt="WordPress">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">WordPress</span>
+                    </div>
+                    <!-- GoDaddy -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/godaddy/C5A059" class="w-6 h-6 object-contain" alt="GoDaddy">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">GoDaddy</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Category 3: Scheduling & CRM -->
+            <section class="mb-20">
+                <div class="flex items-center gap-4 mb-8">
+                    <h2 class="text-2xl font-serif text-charcoal">Scheduling & CRM</h2>
+                    <div class="flex-grow h-px bg-charcoal/10"></div>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-5">
+                    <!-- Buffer -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/buffer/C5A059" class="w-6 h-6 object-contain" alt="Buffer">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Buffer</span>
+                    </div>
+                    <!-- Sprout Social -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/sproutsocial/C5A059" class="w-6 h-6 object-contain" alt="Sprout Social">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Sprout Social</span>
+                    </div>
+                    <!-- Facebook Meta -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/meta/C5A059" class="w-6 h-6 object-contain" alt="Facebook Meta">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Meta</span>
+                    </div>
+                    <!-- Later -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://logo.clearbit.com/later.com" class="w-6 h-6 object-contain" alt="Later" onerror="this.src='https://www.google.com/s2/favicons?sz=64&domain=later.com'">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Later</span>
+                    </div>
+                    <!-- Follow Up Boss -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://logo.clearbit.com/followupboss.com" class="w-6 h-6 object-contain" alt="Follow Up Boss" onerror="this.src='https://www.google.com/s2/favicons?sz=64&domain=followupboss.com'">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Follow Up Boss</span>
+                    </div>
+                    <!-- Zoho -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/zoho/C5A059" class="w-6 h-6 object-contain" alt="Zoho">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Zoho</span>
+                    </div>
+                    <!-- Townsquare -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://logo.clearbit.com/townsquareinteractive.com" class="w-6 h-6 object-contain" alt="Townsquare" onerror="this.src='https://www.google.com/s2/favicons?sz=64&domain=townsquareinteractive.com'">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Townsquare</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Category 4: Productivity & Automation -->
+            <section class="mb-20">
+                <div class="flex items-center gap-4 mb-8">
+                    <h2 class="text-2xl font-serif text-charcoal">Productivity & Automation</h2>
+                    <div class="flex-grow h-px bg-charcoal/10"></div>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-5">
+                    <!-- Clickup -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/clickup/C5A059" class="w-6 h-6 object-contain" alt="Clickup">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Clickup</span>
+                    </div>
+                    <!-- Notion -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/notion/C5A059" class="w-6 h-6 object-contain" alt="Notion">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Notion</span>
+                    </div>
+                    <!-- Google Suite -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/google/C5A059" class="w-6 h-6 object-contain" alt="Google Suite">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Google Suite</span>
+                    </div>
+                    <!-- Microsoft Office -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/microsoftoffice/C5A059" class="w-6 h-6 object-contain" alt="Microsoft Office">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">MS Office</span>
+                    </div>
+                    <!-- Perplexity -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/perplexity/C5A059" class="w-6 h-6 object-contain" alt="Perplexity">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Perplexity</span>
+                    </div>
+                    <!-- GPT / OpenAI -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/openai/C5A059" class="w-6 h-6 object-contain" alt="GPT">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">GPT</span>
+                    </div>
+                    <!-- Google AI Studio -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/google/C5A059" class="w-6 h-6 object-contain" alt="AI Studio">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">AI Studio</span>
+                    </div>
+                    <!-- Claude -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/anthropic/C5A059" class="w-6 h-6 object-contain" alt="Claude">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Claude</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Category 5: Strategy & E-commerce Research -->
+            <section class="mb-20">
+                <div class="flex items-center gap-4 mb-8">
+                    <h2 class="text-2xl font-serif text-charcoal">Strategy & E-commerce Research</h2>
+                    <div class="flex-grow h-px bg-charcoal/10"></div>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-5">
+                    <!-- Display Purposes -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://logo.clearbit.com/displaypurposes.com" class="w-6 h-6 object-contain" alt="Display Purposes" onerror="this.src='https://www.google.com/s2/favicons?sz=64&domain=displaypurposes.com'">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Display Purposes</span>
+                    </div>
+                    <!-- ChatGPT -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/openai/C5A059" class="w-6 h-6 object-contain" alt="ChatGPT">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">ChatGPT</span>
+                    </div>
+                    <!-- Gemini -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/google-gemini/C5A059" class="w-6 h-6 object-contain" alt="Gemini">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Gemini</span>
+                    </div>
+                    <!-- Answer the Public -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://logo.clearbit.com/answerthepublic.com" class="w-6 h-6 object-contain" alt="Answer the Public" onerror="this.src='https://www.google.com/s2/favicons?sz=64&domain=answerthepublic.com'">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Answer the Public</span>
+                    </div>
+                    <!-- Google Trends -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/googletrends/C5A059" class="w-6 h-6 object-contain" alt="Google Trends">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Google Trends</span>
+                    </div>
+                    <!-- Shopify -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/shopify/C5A059" class="w-6 h-6 object-contain" alt="Shopify">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Shopify</span>
+                    </div>
+                    <!-- Amazon -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://cdn.simpleicons.org/amazon/C5A059" class="w-6 h-6 object-contain" alt="Amazon">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">Amazon</span>
+                    </div>
+                    <!-- OnBuy -->
+                    <div class="glass-card p-5 group flex items-center gap-4">
+                        <img src="https://logo.clearbit.com/onbuy.com" class="w-6 h-6 object-contain" alt="OnBuy" onerror="this.src='https://www.google.com/s2/favicons?sz=64&domain=onbuy.com'">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-charcoal/80 group-hover:text-gold transition-colors">OnBuy</span>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-off-white py-20 px-6 border-t border-charcoal/5">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
+            <div class="text-3xl font-serif font-bold tracking-tighter">
+                RH<span class="text-gold">.</span>
+            </div>
+            <div class="flex gap-10 text-xs font-bold tracking-[0.2em] uppercase text-charcoal/60">
+                <a href="#" class="hover:text-gold transition-colors">LinkedIn</a>
+                <a href="#" class="hover:text-gold transition-colors">Twitter</a>
+                <a href="#" class="hover:text-gold transition-colors">Instagram</a>
+            </div>
+            <div class="text-xs text-charcoal/40 font-light">
+                &copy; 2026 ROCHELLE HEMBRA. ALL RIGHTS RESERVED.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        const btn = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+        const triggers = document.querySelectorAll('.accordion-trigger');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        triggers.forEach(trigger => {
+            trigger.addEventListener('click', () => {
+                const parent = trigger.parentElement;
+                parent.classList.toggle('accordion-active');
+            });
+        });
+
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>

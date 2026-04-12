@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organic Posts | Marketing & SEO Associate</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'off-white': '#F9F9F9',
+                        'charcoal': '#1A1A1A',
+                        'gold': '#C5A059',
+                    },
+                    fontFamily: {
+                        'serif': ['"Playfair Display"', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #F9F9F9; color: #1A1A1A; }
+        h1, h2, h3, h4, .font-serif { font-family: 'Playfair Display', serif; }
+        .nav-link { position: relative; transition: color 0.3s ease; }
+        .nav-link::after { content: ''; position: absolute; width: 0; height: 1px; bottom: -2px; left: 0; background-color: #C5A059; transition: width 0.3s ease; }
+        .nav-link:hover::after { width: 100%; }
+        .dropdown-menu { opacity: 0; visibility: hidden; transform: translateY(-10px); transition: all 0.3s ease-out; }
+        .group:hover .dropdown-menu { opacity: 1; visibility: visible; transform: translateY(0); }
+        .accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; }
+        .accordion-active .accordion-content { max-height: 500px; }
+        .form-input {
+            width: 100%; padding: 1rem; background: transparent; border: 1px solid rgba(26,26,26,0.1); 
+            transition: all 0.3s ease; outline: none; font-family: 'Inter', sans-serif;
+        }
+        .form-input:focus { border-color: #C5A059; box-shadow: 0 4px 12px rgba(197,160,89,0.1); }
+
+        
+    </style>
+
+</head>
+<body class="min-h-screen text-charcoal selection:bg-gold selection:text-white pt-20" style="background: linear-gradient(to bottom, #F9F9F9 3%, #F0E8D5 100%); background-attachment: fixed;">
+
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 w-full z-50 bg-off-white/80 backdrop-blur-md border-b border-charcoal/5">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-serif font-bold tracking-tighter hover:opacity-80 transition-opacity">
+                RH<span class="text-gold">.</span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center space-x-8 text-xs font-bold tracking-widest uppercase">
+                <a href="index.html#home" class="nav-link text-charcoal/70 hover:text-gold transition-colors">Home</a>
+                <a href="testimonials.html" class="nav-link text-charcoal/70 hover:text-gold transition-colors">Testimonials</a>
+
+                <!-- Social Media Dropdown -->
+                <div class="relative group h-20 flex items-center">
+                    <button class="nav-link text-charcoal/70 hover:text-gold transition-colors flex items-center gap-1">
+                        Social Media <svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="dropdown-menu absolute top-20 left-0 w-48 bg-white border border-charcoal/5 shadow-xl py-4">
+                        <a href="organic.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors text-gold font-bold">Organic</a>
+                        <a href="analytics.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Insights & Analytics</a>
+                        <a href="wellness-case-study.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">1,200% Reach Growth</a>
+                    </div>
+                </div>
+
+                <!-- SEO Dropdown -->
+                <div class="relative group h-20 flex items-center">
+                    <button class="nav-link text-charcoal/70 hover:text-gold transition-colors flex items-center gap-1">
+                        SEO <svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="dropdown-menu absolute top-20 left-0 w-56 bg-white border border-charcoal/5 shadow-xl py-4">
+                        <div class="px-6 py-2 text-[8px] text-charcoal/40 font-bold uppercase tracking-[0.2em] pointer-events-none">Case Studies</div>
+                        <a href="local-seo.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Local SEO Case Study 1</a>
+                        <a href="seo-case-study-2.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Local SEO Case Study 2</a>
+                        <a href="funnels-ad-copy.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Funnels & Ad Copy</a>
+                        <a href="google-ads.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Google Ads</a>
+                    </div>
+                </div>
+
+                <!-- Web Dev Dropdown -->
+                <div class="relative group h-20 flex items-center">
+                    <button class="nav-link text-charcoal/70 hover:text-gold transition-colors flex items-center gap-1">
+                        Web Development <svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="dropdown-menu absolute top-20 left-0 w-48 bg-white border border-charcoal/5 shadow-xl py-4">
+                        <a href="uiux-coming-soon.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">UI/UX (Coming Soon)</a>
+                        <a href="portfolio-development.html" class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Websites</a>
+                    </div>
+                </div>
+
+                <a href="tools.html" class="nav-link text-charcoal/70 hover:text-gold transition-colors">Tools</a>
+            </div>
+
+            <div class="lg:hidden">
+                <button id="mobile-menu-button" class="p-2 text-charcoal">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
+
+            <a href="contact.html" class="hidden lg:block border border-charcoal/20 px-6 py-2 text-xs font-bold tracking-widest uppercase bg-charcoal text-white hover:bg-gold hover:border-gold transition-colors">
+                Contact
+            </a>
+        </div>
+        
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-off-white border-t border-charcoal/5 absolute top-20 left-0 w-full overflow-y-auto max-h-[calc(100vh-80px)] shadow-2xl">
+            <div class="px-6 py-8 space-y-6 text-xs font-bold tracking-widest uppercase">
+                <a href="index.html#home" class="block py-2 border-b border-charcoal/5">Home</a>
+                <a href="testimonials.html" class="block py-2 border-b border-charcoal/5">Testimonials</a>
+                
+                <!-- Mobile Accordion Social -->
+                <div class="mobile-accordion">
+                    <button class="accordion-trigger w-full flex justify-between items-center py-2 border-b border-charcoal/5">
+                        Social Media <svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content bg-charcoal/5">
+                        <a href="organic.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px] text-gold">Organic</a>
+                        <a href="analytics.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Insights & Analytics</a>
+                        <a href="wellness-case-study.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">1,200% Reach Growth</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Accordion SEO -->
+                <div class="mobile-accordion">
+                    <button class="accordion-trigger w-full flex justify-between items-center py-2 border-b border-charcoal/5">
+                        SEO <svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content bg-charcoal/5">
+                        <div class="px-6 py-3 border-b border-charcoal/5 text-[8px] text-charcoal/40 font-bold uppercase tracking-[0.2em] pointer-events-none">Case Studies</div>
+                        <a href="local-seo.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Local SEO Case Study 1</a>
+                        <a href="seo-case-study-2.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Local SEO Case Study 2</a>
+                        <a href="funnels-ad-copy.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Funnels & Ad Copy</a>
+                        <a href="google-ads.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Google Ads</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Accordion Web Dev -->
+                <div class="mobile-accordion">
+                    <button class="accordion-trigger w-full flex justify-between items-center py-2 border-b border-charcoal/5">
+                        Web Development <svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content bg-charcoal/5">
+                        <a href="uiux-coming-soon.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">UI/UX (Coming Soon)</a>
+                        <a href="portfolio-development.html" class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Websites</a>
+                    </div>
+                </div>
+
+                <a href="tools.html" class="block py-2 border-b border-charcoal/5">Tools</a>
+                
+                <a href="contact.html" class="block py-4 mt-6 text-center bg-charcoal text-white hover:bg-gold transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+    <main class="pt-32 pb-24 px-4 sm:px-6">
+        <div class="max-w-6xl mx-auto mb-24 animate-fade-in pt-8">
+            
+            <!-- Full-Width Header -->
+            <div class="mb-14 text-center lg:text-left">
+                <span class="text-gold font-medium tracking-[0.3em] uppercase text-sm block mb-4">Social Media Strategy</span>
+                <h1 class="text-5xl md:text-7xl font-serif font-medium leading-tight mb-4 text-charcoal">
+                    Organic <span class="italic text-gold">Posts.</span>
+                </h1>
+                <p class="text-lg text-charcoal/60 font-light">
+                    A scroll-stopping social media design
+                </p>
+            </div>
+
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-16 min-h-[630px]">
+                <!-- Left Column: iPhone Mockup -->
+                <div class="flex-shrink-0">
+                    <div class="relative w-[300px] h-[630px] bg-black rounded-[45px] shadow-2xl border-[12px] border-charcoal ring-1 ring-white/10 overflow-hidden">
+                        <!-- Notch -->
+                        <div class="absolute top-0 inset-x-0 w-[140px] h-[25px] bg-charcoal rounded-b-2xl mx-auto z-20"></div>
+                        
+                        <video class="w-full h-full object-cover rounded-[32px] absolute inset-0 z-10" poster="" controls playsinline>
+                            <source src="assets/organic-13.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+
+                <!-- Right Column: The Dashboard -->
+                <div class="w-full lg:max-w-xl flex flex-col justify-center space-y-8 h-full">
+                    
+                    <!-- Primary Metric Card -->
+                    <div class="bg-white rounded-[24px] border border-[#f0f2f5] p-12 shadow-lg text-center transform hover:scale-[1.02] transition-transform">
+                        <div class="text-xs uppercase tracking-[0.3em] text-gold font-bold mb-4">Total Performance</div>
+                        <div class="text-[5.5rem] leading-none font-bold text-gray-900 tracking-tighter">100,006</div>
+                        <div class="text-[15px] text-gray-500 font-medium mt-4 uppercase tracking-widest">Organic Views</div>
+                    </div>
+
+                    <!-- Secondary Metrics (3-column) -->
+                    <div class="bg-white rounded-[24px] border border-[#f0f2f5] p-10 shadow-md">
+                        <div class="grid grid-cols-3 gap-6 divide-x divide-gray-100 text-center">
+                            <div>
+                                <div class="text-4xl font-bold text-gray-900">87,467</div>
+                                <div class="text-xs text-gray-500 font-bold mt-2 uppercase tracking-wider">Viewers</div>
+                            </div>
+                            <div>
+                                <div class="text-4xl font-bold text-gray-900">437</div>
+                                <div class="text-xs text-gray-500 font-bold mt-2 uppercase tracking-wider">Reactions</div>
+                            </div>
+                            <div>
+                                <div class="text-4xl font-bold text-gray-900">38</div>
+                                <div class="text-xs text-gray-500 font-bold mt-2 uppercase tracking-wider">Comments</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Reaction Row -->
+                    <div class="bg-white rounded-[24px] border border-[#f0f2f5] p-8 shadow-md flex items-center justify-between">
+                        <div class="flex items-center gap-6">
+                            <span class="text-[13px] text-gray-500 font-bold whitespace-nowrap uppercase tracking-widest hidden sm:block">Top Reactions</span>
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 rounded-full bg-[#1877f2] flex items-center justify-center text-xl shadow-sm ring-[5px] ring-white z-[70]">👍</div>
+                                <div class="w-12 h-12 rounded-full bg-[#f33e58] flex items-center justify-center text-xl shadow-sm ring-[5px] ring-white -ml-4 z-[60]">❤️</div>
+                                <div class="w-12 h-12 rounded-full bg-[#f7b928] flex items-center justify-center text-xl shadow-sm ring-[5px] ring-white -ml-4 z-[50]">🫂</div>
+                                <div class="w-12 h-12 rounded-full bg-[#f7b928] flex items-center justify-center text-xl shadow-sm ring-[5px] ring-white -ml-4 z-[40]">😆</div>
+                                <div class="w-12 h-12 rounded-full bg-[#f7b928] flex items-center justify-center text-xl shadow-sm ring-[5px] ring-white -ml-4 z-[30]">😮</div>
+                            </div>
+                        </div>
+                        <div class="text-4xl font-bold text-gray-900">444</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+            
+            <div class="max-w-3xl mx-auto mt-32 mb-16 text-center space-y-8 animate-fade-in" style="animation-delay: 0.3s">
+                <p class="text-[20px] leading-loose text-charcoal/80 font-serif tracking-wide">
+                    To drive growth for CWD Pond, I developed a multi-layered DIY promotion strategy designed to convert casual scrollers into active customers. By condensing complex construction into a high-energy <strong class="text-gold font-bold antialiased">1-minute timelapse</strong>, we removed the "intimidation factor" of pond building, using Carl’s on-camera updates to establish <strong class="text-charcoal font-extrabold antialiased">human trust</strong> and expert authority.
+                </p>
+                <p class="text-[20px] leading-loose text-charcoal/80 font-serif tracking-wide">
+                    The results were immediate: we achieved <strong class="text-gold font-bold antialiased">100,000+ views</strong> and 87,467 unique viewers by targeting high-intent gardeners and koi enthusiasts. By integrating strategic CTA pop-ups and maintaining a helpful, motivating tone, we successfully funneled an organic audience directly to the pond kit storefront, proving that data-driven visual storytelling is the key to scaling luxury outdoor brands.
+                </p>
+
+                <!-- VIEW ALL Button Positioned After Narrative -->
+                <div id="viewAllContainer" class="mt-20 z-[100] transition-all duration-700">
+                    <button id="viewAllBtn" class="bg-gold text-white px-12 py-5 text-sm font-bold tracking-[0.3em] uppercase hover:bg-charcoal transition-all shadow-2xl flex items-center gap-4 group mx-auto">
+                        VIEW ALL
+                        <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="max-w-6xl mx-auto mb-24 relative" id="peekContainer">
+                <div id="goldOverlay" class="absolute inset-0 bg-off-white z-[50] transition-all duration-700 pointer-events-none" style="display: none;"></div>
+                
+                <!-- Section 1: Real Estate Video Grid -->
+                <section id="real-estate" class="mb-32 opacity-0 translate-y-10 transition-all duration-700" style="display: none;">
+                    <h2 class="text-3xl md:text-4xl font-serif text-charcoal mb-12 text-center uppercase tracking-widest">Real Estate</h2>
+                    <div id="masterGalleryContainer" class="w-full z-10 transition-all duration-1000 overflow-hidden">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 max-w-5xl mx-auto">
+                <div class="flex justify-center transition-transform hover:-translate-y-2 duration-300">
+                    <div class="relative w-[287px] h-[496px] bg-black rounded-[40px] shadow-2xl border-[10px] border-charcoal ring-1 ring-white/10 overflow-hidden flex-shrink-0">
+                        <!-- Notch -->
+                        <div class="absolute top-0 inset-x-0 w-[120px] h-[20px] bg-charcoal rounded-b-xl mx-auto z-20"></div>
+                        <div class="w-full h-full rounded-[30px] overflow-hidden relative z-10 bg-[#1a1a1a] flex items-center justify-center">
+                            <iframe src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F926578043390431%2F&show_text=false&width=267&t=0" width="267" height="476" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex justify-center transition-transform hover:-translate-y-2 duration-300">
+                    <div class="relative w-[287px] h-[496px] bg-black rounded-[40px] shadow-2xl border-[10px] border-charcoal ring-1 ring-white/10 overflow-hidden flex-shrink-0">
+                        <!-- Notch -->
+                        <div class="absolute top-0 inset-x-0 w-[120px] h-[20px] bg-charcoal rounded-b-xl mx-auto z-20"></div>
+                        <div class="w-full h-full rounded-[30px] overflow-hidden relative z-10 bg-[#1a1a1a] flex items-center justify-center">
+                            <iframe src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1443318164187170%2F&show_text=false&width=267&t=0" width="267" height="476" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex justify-center transition-transform hover:-translate-y-2 duration-300">
+                    <div class="relative w-[287px] h-[496px] bg-black rounded-[40px] shadow-2xl border-[10px] border-charcoal ring-1 ring-white/10 overflow-hidden flex-shrink-0">
+                        <!-- Notch -->
+                        <div class="absolute top-0 inset-x-0 w-[120px] h-[20px] bg-charcoal rounded-b-xl mx-auto z-20"></div>
+                        <div class="w-full h-full rounded-[30px] overflow-hidden relative z-10 bg-[#1a1a1a] flex items-center justify-center">
+                            <iframe src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F3481829981965163%2F&show_text=false&width=267&t=0" width="267" height="476" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex justify-center transition-transform hover:-translate-y-2 duration-300">
+                    <div class="relative w-[287px] h-[496px] bg-black rounded-[40px] shadow-2xl border-[10px] border-charcoal ring-1 ring-white/10 overflow-hidden flex-shrink-0">
+                        <!-- Notch -->
+                        <div class="absolute top-0 inset-x-0 w-[120px] h-[20px] bg-charcoal rounded-b-xl mx-auto z-20"></div>
+                        <div class="w-full h-full rounded-[30px] overflow-hidden relative z-10 bg-[#1a1a1a] flex items-center justify-center">
+                            <iframe src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F2915834078620517%2F&show_text=false&width=267&t=0" width="267" height="476" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex justify-center transition-transform hover:-translate-y-2 duration-300">
+                    <div class="relative w-[287px] h-[496px] bg-black rounded-[40px] shadow-2xl border-[10px] border-charcoal ring-1 ring-white/10 overflow-hidden flex-shrink-0">
+                        <!-- Notch -->
+                        <div class="absolute top-0 inset-x-0 w-[120px] h-[20px] bg-charcoal rounded-b-xl mx-auto z-20"></div>
+                        <div class="w-full h-full rounded-[30px] overflow-hidden relative z-10 bg-[#1a1a1a] flex items-center justify-center">
+                            <iframe src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1720579642057754%2F&show_text=false&width=267&t=0" width="267" height="476" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex justify-center transition-transform hover:-translate-y-2 duration-300">
+                    <div class="relative w-[287px] h-[496px] bg-black rounded-[40px] shadow-2xl border-[10px] border-charcoal ring-1 ring-white/10 overflow-hidden flex-shrink-0">
+                        <!-- Notch -->
+                        <div class="absolute top-0 inset-x-0 w-[120px] h-[20px] bg-charcoal rounded-b-xl mx-auto z-20"></div>
+                        <div class="w-full h-full rounded-[30px] overflow-hidden relative z-10 bg-[#1a1a1a] flex items-center justify-center">
+                            <iframe src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F26918074454466982%2F&show_text=false&width=267&t=0" width="267" height="476" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex justify-center transition-transform hover:-translate-y-2 duration-300">
+                    <div class="relative w-[287px] h-[496px] bg-black rounded-[40px] shadow-2xl border-[10px] border-charcoal ring-1 ring-white/10 overflow-hidden flex-shrink-0">
+                        <!-- Notch -->
+                        <div class="absolute top-0 inset-x-0 w-[120px] h-[20px] bg-charcoal rounded-b-xl mx-auto z-20"></div>
+                        <div class="w-full h-full rounded-[30px] overflow-hidden relative z-10 bg-[#1a1a1a] flex items-center justify-center">
+                            <iframe src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1485084479901978%2F&show_text=false&width=267&t=0" width="267" height="476" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex justify-center transition-transform hover:-translate-y-2 duration-300">
+                    <div class="relative w-[287px] h-[496px] bg-black rounded-[40px] shadow-2xl border-[10px] border-charcoal ring-1 ring-white/10 overflow-hidden flex-shrink-0">
+                        <!-- Notch -->
+                        <div class="absolute top-0 inset-x-0 w-[120px] h-[20px] bg-charcoal rounded-b-xl mx-auto z-20"></div>
+                        <div class="w-full h-full rounded-[30px] overflow-hidden relative z-10 bg-[#1a1a1a] flex items-center justify-center">
+                            <iframe src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F934494905957297%2F&show_text=false&width=267&t=0" width="267" height="476" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex justify-center transition-transform hover:-translate-y-2 duration-300">
+                    <div class="relative w-[287px] h-[496px] bg-black rounded-[40px] shadow-2xl border-[10px] border-charcoal ring-1 ring-white/10 overflow-hidden flex-shrink-0">
+                        <!-- Notch -->
+                        <div class="absolute top-0 inset-x-0 w-[120px] h-[20px] bg-charcoal rounded-b-xl mx-auto z-20"></div>
+                        <div class="w-full h-full rounded-[30px] overflow-hidden relative z-10 bg-[#1a1a1a] flex items-center justify-center">
+                            <iframe src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1239078711698661%2F&show_text=false&width=267&t=0" width="267" height="476" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe>
+                        </div>
+                    </div>
+                </div>
+                    </div>
+                </section>
+
+                <!-- Section 2: Executive Coaching -->
+                <section id="executive-coaching" class="opacity-0 transition-all duration-1000 transform translate-y-10" style="display: none;">
+                    <h2 class="text-3xl md:text-4xl font-serif text-charcoal mb-12 text-center uppercase tracking-widest">Executive Coaching</h2>
+                    <div class="max-w-6xl mx-auto animate-slide-up" style="animation-delay: 0.2s">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <div class="bg-white rounded-[10px] border border-gray-200 overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300">
+                <div class="flex items-center gap-3 px-3.5 py-3">
+                    <div class="w-[38px] h-[38px] rounded-full flex items-center justify-center text-white text-[13px] font-bold shrink-0" style="background-color: #8B6914">CT</div>
+                    <div class="flex-1">
+                        <div class="font-bold text-[#050505] text-sm leading-tight">CT Impact</div>
+                        <div class="text-xs text-[#65676b] mt-0.5">Feb 24 &middot; 🌐</div>
+                    </div>
+                </div>
+                <img class="w-full aspect-square object-cover" src="assets/organic-1.png" alt="Post">
+                <div class="px-3.5 py-3 text-[13px] text-[#050505] leading-snug flex-1">
+                    Come Join Us — Strategic Synergy: Transformative Coaching for Business Titans. Monday, Feb 26 | 11 AM MT
+                    <span class="block text-gold mt-1 text-xs">#StrategicSynergy #BusinessCoaching #CTImpact</span>
+                </div>
+                <div class="px-3.5 py-2.5 flex justify-between items-center border-t border-gray-100 text-xs text-[#65676b]">
+                    <div class="flex items-center gap-1.5">
+                        <div class="flex items-center"><div class="w-[18px] h-[18px] rounded-full bg-[#1877f2] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">👍</div><div class="w-[18px] h-[18px] rounded-full bg-[#f33e58] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">❤️</div></div>
+                        <span>247</span>
+                    </div>
+                    <span>38 comments &middot; 91 shares</span>
+                </div>
+                <div class="px-2 py-2 flex items-center justify-between border-t border-gray-100">
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">👍 Like</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">💬 Comment</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">↗ Share</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-[10px] border border-gray-200 overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300">
+                <div class="flex items-center gap-3 px-3.5 py-3">
+                    <div class="w-[38px] h-[38px] rounded-full flex items-center justify-center text-white text-[13px] font-bold shrink-0" style="background-color: #8B6914">CT</div>
+                    <div class="flex-1">
+                        <div class="font-bold text-[#050505] text-sm leading-tight">CT Impact</div>
+                        <div class="text-xs text-[#65676b] mt-0.5">2d &middot; 🌐</div>
+                    </div>
+                </div>
+                <img class="w-full aspect-square object-cover" src="assets/organic-2.png" alt="Post">
+                <div class="px-3.5 py-3 text-[13px] text-[#050505] leading-snug flex-1">
+                    Upcoming FREE Webinar — Feb 26. Cultivate leadership skills, foster strategic thinking, and drive impactful change!
+                    <span class="block text-gold mt-1 text-xs">#FreeWebinar #Leadership #CTImpact</span>
+                </div>
+                <div class="px-3.5 py-2.5 flex justify-between items-center border-t border-gray-100 text-xs text-[#65676b]">
+                    <div class="flex items-center gap-1.5">
+                        <div class="flex items-center"><div class="w-[18px] h-[18px] rounded-full bg-[#1877f2] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">👍</div><div class="w-[18px] h-[18px] rounded-full bg-[#f33e58] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">❤️</div><div class="w-[18px] h-[18px] rounded-full bg-[#f7b928] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">😮</div></div>
+                        <span>183</span>
+                    </div>
+                    <span>24 comments &middot; 62 shares</span>
+                </div>
+                <div class="px-2 py-2 flex items-center justify-between border-t border-gray-100">
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">👍 Like</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">💬 Comment</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">↗ Share</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-[10px] border border-gray-200 overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300">
+                <div class="flex items-center gap-3 px-3.5 py-3">
+                    <div class="w-[38px] h-[38px] rounded-full flex items-center justify-center text-white text-[13px] font-bold shrink-0" style="background-color: #d93025">CB</div>
+                    <div class="flex-1">
+                        <div class="font-bold text-[#050505] text-sm leading-tight">Cyberbacker Alaska</div>
+                        <div class="text-xs text-[#65676b] mt-0.5">Dec 24 &middot; 🌐</div>
+                    </div>
+                </div>
+                <img class="w-full aspect-square object-cover" src="assets/organic-3.png" alt="Post">
+                <div class="px-3.5 py-3 text-[13px] text-[#050505] leading-snug flex-1">
+                    Wishing you a Merry Christmas filled with joy and wonder. Thank you for your continued partnership and support!
+                    <span class="block text-gold mt-1 text-xs">#HappyHolidays #Cyberbacker</span>
+                </div>
+                <div class="px-3.5 py-2.5 flex justify-between items-center border-t border-gray-100 text-xs text-[#65676b]">
+                    <div class="flex items-center gap-1.5">
+                        <div class="flex items-center"><div class="w-[18px] h-[18px] rounded-full bg-[#1877f2] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">👍</div><div class="w-[18px] h-[18px] rounded-full bg-[#f33e58] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">❤️</div></div>
+                        <span>312</span>
+                    </div>
+                    <span>57 comments &middot; 28 shares</span>
+                </div>
+                <div class="px-2 py-2 flex items-center justify-between border-t border-gray-100">
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">👍 Like</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">💬 Comment</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">↗ Share</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-[10px] border border-gray-200 overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300">
+                <div class="flex items-center gap-3 px-3.5 py-3">
+                    <div class="w-[38px] h-[38px] rounded-full flex items-center justify-center text-white text-[13px] font-bold shrink-0" style="background-color: #8B6914">CT</div>
+                    <div class="flex-1">
+                        <div class="font-bold text-[#050505] text-sm leading-tight">CT Impact</div>
+                        <div class="text-xs text-[#65676b] mt-0.5">Mar 18 &middot; 🌐</div>
+                    </div>
+                </div>
+                <img class="w-full aspect-square object-cover" src="assets/organic-4.png" alt="Post">
+                <div class="px-3.5 py-3 text-[13px] text-[#050505] leading-snug flex-1">
+                    Message to Mission Summit — FREE 14-Day Online Summit. Turn your heartfelt message into a powerful mission! March 18–31.
+                    <span class="block text-gold mt-1 text-xs">#MessageToMission #OnlineSummit</span>
+                </div>
+                <div class="px-3.5 py-2.5 flex justify-between items-center border-t border-gray-100 text-xs text-[#65676b]">
+                    <div class="flex items-center gap-1.5">
+                        <div class="flex items-center"><div class="w-[18px] h-[18px] rounded-full bg-[#1877f2] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">👍</div><div class="w-[18px] h-[18px] rounded-full bg-[#f33e58] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">❤️</div><div class="w-[18px] h-[18px] rounded-full bg-[#f7b928] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">😮</div></div>
+                        <span>421</span>
+                    </div>
+                    <span>74 comments &middot; 153 shares</span>
+                </div>
+                <div class="px-2 py-2 flex items-center justify-between border-t border-gray-100">
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">👍 Like</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">💬 Comment</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">↗ Share</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-[10px] border border-gray-200 overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300">
+                <div class="flex items-center gap-3 px-3.5 py-3">
+                    <div class="w-[38px] h-[38px] rounded-full flex items-center justify-center text-white text-[13px] font-bold shrink-0" style="background-color: #8B6914">CT</div>
+                    <div class="flex-1">
+                        <div class="font-bold text-[#050505] text-sm leading-tight">CT Impact</div>
+                        <div class="text-xs text-[#65676b] mt-0.5">Mar 19 &middot; 🌐</div>
+                    </div>
+                </div>
+                <img class="w-full aspect-square object-cover" src="assets/organic-5.png" alt="Post">
+                <div class="px-3.5 py-3 text-[13px] text-[#050505] leading-snug flex-1">
+                    March 21 Speakers — Jake Clendenning & Courtney Kaplan at the FREE Message to Mission Online Speaker Summit!
+                    <span class="block text-gold mt-1 text-xs">#MessageToMission #Speakers #CTImpact</span>
+                </div>
+                <div class="px-3.5 py-2.5 flex justify-between items-center border-t border-gray-100 text-xs text-[#65676b]">
+                    <div class="flex items-center gap-1.5">
+                        <div class="flex items-center"><div class="w-[18px] h-[18px] rounded-full bg-[#1877f2] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">👍</div><div class="w-[18px] h-[18px] rounded-full bg-[#f33e58] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">❤️</div></div>
+                        <span>198</span>
+                    </div>
+                    <span>31 comments &middot; 77 shares</span>
+                </div>
+                <div class="px-2 py-2 flex items-center justify-between border-t border-gray-100">
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">👍 Like</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">💬 Comment</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">↗ Share</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-[10px] border border-gray-200 overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300">
+                <div class="flex items-center gap-3 px-3.5 py-3">
+                    <div class="w-[38px] h-[38px] rounded-full flex items-center justify-center text-white text-[13px] font-bold shrink-0" style="background-color: #8B6914">CT</div>
+                    <div class="flex-1">
+                        <div class="font-bold text-[#050505] text-sm leading-tight">CT Impact</div>
+                        <div class="text-xs text-[#65676b] mt-0.5">Mar 20 &middot; 🌐</div>
+                    </div>
+                </div>
+                <img class="w-full aspect-square object-cover" src="assets/organic-6.png" alt="Post">
+                <div class="px-3.5 py-3 text-[13px] text-[#050505] leading-snug flex-1">
+                    The FREE Message to Mission Summit runs March 18–31. Join us on a transformative journey — turn your message into a mission!
+                    <span class="block text-gold mt-1 text-xs">#MessageToMission #FreeEvent #CTImpact</span>
+                </div>
+                <div class="px-3.5 py-2.5 flex justify-between items-center border-t border-gray-100 text-xs text-[#65676b]">
+                    <div class="flex items-center gap-1.5">
+                        <div class="flex items-center"><div class="w-[18px] h-[18px] rounded-full bg-[#1877f2] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">👍</div><div class="w-[18px] h-[18px] rounded-full bg-[#f33e58] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">❤️</div></div>
+                        <span>265</span>
+                    </div>
+                    <span>45 comments &middot; 102 shares</span>
+                </div>
+                <div class="px-2 py-2 flex items-center justify-between border-t border-gray-100">
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">👍 Like</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">💬 Comment</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">↗ Share</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-[10px] border border-gray-200 overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300">
+                <div class="flex items-center gap-3 px-3.5 py-3">
+                    <div class="w-[38px] h-[38px] rounded-full flex items-center justify-center text-white text-[13px] font-bold shrink-0" style="background-color: #8B6914">CT</div>
+                    <div class="flex-1">
+                        <div class="font-bold text-[#050505] text-sm leading-tight">CT Impact</div>
+                        <div class="text-xs text-[#65676b] mt-0.5">4d &middot; 🌐</div>
+                    </div>
+                </div>
+                <img class="w-full aspect-square object-cover" src="assets/organic-7.png" alt="Post">
+                <div class="px-3.5 py-3 text-[13px] text-[#050505] leading-snug flex-1">
+                    Follow us on Social Media! Stay updated on all our events and exchange messages with us. Links in caption!
+                    <span class="block text-gold mt-1 text-xs">#CTImpact #SocialMedia #Leadership</span>
+                </div>
+                <div class="px-3.5 py-2.5 flex justify-between items-center border-t border-gray-100 text-xs text-[#65676b]">
+                    <div class="flex items-center gap-1.5">
+                        <div class="flex items-center"><div class="w-[18px] h-[18px] rounded-full bg-[#1877f2] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">👍</div><div class="w-[18px] h-[18px] rounded-full bg-[#f33e58] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">❤️</div></div>
+                        <span>156</span>
+                    </div>
+                    <span>19 comments &middot; 44 shares</span>
+                </div>
+                <div class="px-2 py-2 flex items-center justify-between border-t border-gray-100">
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">👍 Like</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">💬 Comment</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">↗ Share</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-[10px] border border-gray-200 overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300">
+                <div class="flex items-center gap-3 px-3.5 py-3">
+                    <div class="w-[38px] h-[38px] rounded-full flex items-center justify-center text-white text-[13px] font-bold shrink-0" style="background-color: #d86c00">MR</div>
+                    <div class="flex-1">
+                        <div class="font-bold text-[#050505] text-sm leading-tight">Movement Rx (MRx)</div>
+                        <div class="text-xs text-[#65676b] mt-0.5">May 10 &middot; 🌐</div>
+                    </div>
+                </div>
+                <img class="w-full aspect-square object-cover" src="assets/organic-8.png" alt="Post">
+                <div class="px-3.5 py-3 text-[13px] text-[#050505] leading-snug flex-1">
+                    Be Well, Lead Well — 4-Day Retreat outside Colorado Springs. May 16–19, 2024. Avail it for $400!
+                    <span class="block text-gold mt-1 text-xs">#BeWellLeadWell #LeadershipRetreat #MRx</span>
+                </div>
+                <div class="px-3.5 py-2.5 flex justify-between items-center border-t border-gray-100 text-xs text-[#65676b]">
+                    <div class="flex items-center gap-1.5">
+                        <div class="flex items-center"><div class="w-[18px] h-[18px] rounded-full bg-[#1877f2] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">👍</div><div class="w-[18px] h-[18px] rounded-full bg-[#f33e58] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">❤️</div></div>
+                        <span>289</span>
+                    </div>
+                    <span>43 comments &middot; 87 shares</span>
+                </div>
+                <div class="px-2 py-2 flex items-center justify-between border-t border-gray-100">
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">👍 Like</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">💬 Comment</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">↗ Share</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-[10px] border border-gray-200 overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300">
+                <div class="flex items-center gap-3 px-3.5 py-3">
+                    <div class="w-[38px] h-[38px] rounded-full flex items-center justify-center text-white text-[13px] font-bold shrink-0" style="background-color: #d86c00">MR</div>
+                    <div class="flex-1">
+                        <div class="font-bold text-[#050505] text-sm leading-tight">Movement Rx (MRx)</div>
+                        <div class="text-xs text-[#65676b] mt-0.5">May 11 &middot; 🌐</div>
+                    </div>
+                </div>
+                <img class="w-full aspect-square object-cover" src="assets/organic-9.png" alt="Post">
+                <div class="px-3.5 py-3 text-[13px] text-[#050505] leading-snug flex-1">
+                    Be Well to Lead Well — an immersive, freeing weekend to help you take back control of your time. May 16–19, 2024.
+                    <span class="block text-gold mt-1 text-xs">#BeWellLeadWell #Retreat #MRx</span>
+                </div>
+                <div class="px-3.5 py-2.5 flex justify-between items-center border-t border-gray-100 text-xs text-[#65676b]">
+                    <div class="flex items-center gap-1.5">
+                        <div class="flex items-center"><div class="w-[18px] h-[18px] rounded-full bg-[#1877f2] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">👍</div><div class="w-[18px] h-[18px] rounded-full bg-[#f33e58] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">❤️</div><div class="w-[18px] h-[18px] rounded-full bg-[#f7b928] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">😮</div></div>
+                        <span>231</span>
+                    </div>
+                    <span>36 comments &middot; 69 shares</span>
+                </div>
+                <div class="px-2 py-2 flex items-center justify-between border-t border-gray-100">
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">👍 Like</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">💬 Comment</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">↗ Share</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-[10px] border border-gray-200 overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300">
+                <div class="flex items-center gap-3 px-3.5 py-3">
+                    <div class="w-[38px] h-[38px] rounded-full flex items-center justify-center text-white text-[13px] font-bold shrink-0" style="background-color: #8B6914">CT</div>
+                    <div class="flex-1">
+                        <div class="font-bold text-[#050505] text-sm leading-tight">CT Impact</div>
+                        <div class="text-xs text-[#65676b] mt-0.5">Apr 20 &middot; 🌐</div>
+                    </div>
+                </div>
+                <img class="w-full aspect-square object-cover" src="assets/organic-10.png" alt="Post">
+                <div class="px-3.5 py-3 text-[13px] text-[#050505] leading-snug flex-1">
+                    Business Strategist: Business in a Box with Jacob Clendenning. Friday, April 26 | Starts at 10:00 AM. Register now!
+                    <span class="block text-gold mt-1 text-xs">#BusinessStrategist #CTImpact #Webinar</span>
+                </div>
+                <div class="px-3.5 py-2.5 flex justify-between items-center border-t border-gray-100 text-xs text-[#65676b]">
+                    <div class="flex items-center gap-1.5">
+                        <div class="flex items-center"><div class="w-[18px] h-[18px] rounded-full bg-[#1877f2] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">👍</div><div class="w-[18px] h-[18px] rounded-full bg-[#f33e58] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">❤️</div></div>
+                        <span>198</span>
+                    </div>
+                    <span>31 comments &middot; 58 shares</span>
+                </div>
+                <div class="px-2 py-2 flex items-center justify-between border-t border-gray-100">
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">👍 Like</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">💬 Comment</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">↗ Share</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-[10px] border border-gray-200 overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300">
+                <div class="flex items-center gap-3 px-3.5 py-3">
+                    <div class="w-[38px] h-[38px] rounded-full flex items-center justify-center text-white text-[13px] font-bold shrink-0" style="background-color: #2d5a2d">TD</div>
+                    <div class="flex-1">
+                        <div class="font-bold text-[#050505] text-sm leading-tight">CT Impact · Total Disruption</div>
+                        <div class="text-xs text-[#65676b] mt-0.5">Aug 1 &middot; 🌐</div>
+                    </div>
+                </div>
+                <img class="w-full aspect-square object-cover" src="assets/organic-11.png" alt="Post">
+                <div class="px-3.5 py-3 text-[13px] text-[#050505] leading-snug flex-1">
+                    Total Disruption Conference — August 10. A dynamic dialogue challenging the status quo. Jacob Clendenning & Michael Libercci.
+                    <span class="block text-gold mt-1 text-xs">#TotalDisruption #BusinessConference #CTImpact</span>
+                </div>
+                <div class="px-3.5 py-2.5 flex justify-between items-center border-t border-gray-100 text-xs text-[#65676b]">
+                    <div class="flex items-center gap-1.5">
+                        <div class="flex items-center"><div class="w-[18px] h-[18px] rounded-full bg-[#1877f2] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">👍</div><div class="w-[18px] h-[18px] rounded-full bg-[#f33e58] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">❤️</div><div class="w-[18px] h-[18px] rounded-full bg-[#f7b928] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">🔥</div></div>
+                        <span>534</span>
+                    </div>
+                    <span>96 comments &middot; 201 shares</span>
+                </div>
+                <div class="px-2 py-2 flex items-center justify-between border-t border-gray-100">
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">👍 Like</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">💬 Comment</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">↗ Share</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-[10px] border border-gray-200 overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300">
+                <div class="flex items-center gap-3 px-3.5 py-3">
+                    <div class="w-[38px] h-[38px] rounded-full flex items-center justify-center text-white text-[13px] font-bold shrink-0" style="background-color: #2d5a2d">TD</div>
+                    <div class="flex-1">
+                        <div class="font-bold text-[#050505] text-sm leading-tight">CT Impact · Total Disruption</div>
+                        <div class="text-xs text-[#65676b] mt-0.5">Aug 2 &middot; 🌐</div>
+                    </div>
+                </div>
+                <img class="w-full aspect-square object-cover" src="assets/organic-12.png" alt="Post">
+                <div class="px-3.5 py-3 text-[13px] text-[#050505] leading-snug flex-1">
+                    Total Disruption Conference 2024 — August 10. Expert Speakers, Business Insights & Networking Opportunities.
+                    <span class="block text-gold mt-1 text-xs">#TotalDisruption2024 #Networking #CTImpact</span>
+                </div>
+                <div class="px-3.5 py-2.5 flex justify-between items-center border-t border-gray-100 text-xs text-[#65676b]">
+                    <div class="flex items-center gap-1.5">
+                        <div class="flex items-center"><div class="w-[18px] h-[18px] rounded-full bg-[#1877f2] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">👍</div><div class="w-[18px] h-[18px] rounded-full bg-[#f33e58] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">❤️</div></div>
+                        <span>489</span>
+                    </div>
+                    <span>82 comments &middot; 175 shares</span>
+                </div>
+                <div class="px-2 py-2 flex items-center justify-between border-t border-gray-100">
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">👍 Like</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">💬 Comment</button>
+                    <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">↗ Share</button>
+                </div>
+            </div>
+
+                    </div>
+                </section>
+
+                <!-- Section 3: Health & Wellness -->
+                <section id="health-wellness" class="opacity-0 transition-all duration-1000 transform translate-y-10 mt-32" style="display: none;">
+                    <h2 class="text-3xl md:text-4xl font-serif text-charcoal mb-12 text-center uppercase tracking-widest">Health & Wellness</h2>
+                    
+                    <!-- Video Row -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 max-w-5xl mx-auto mb-20">
+                        <!-- Reel 1 -->
+                        <div class="flex justify-center transition-transform hover:-translate-y-2 duration-300">
+                            <div class="relative w-[287px] h-[496px] bg-black rounded-[40px] shadow-2xl border-[10px] border-charcoal ring-1 ring-white/10 overflow-hidden flex-shrink-0">
+                                <div class="absolute top-0 inset-x-0 w-[120px] h-[20px] bg-charcoal rounded-b-xl mx-auto z-20"></div>
+                                <div class="w-full h-full rounded-[30px] overflow-hidden relative z-10 bg-[#1a1a1a] flex items-center justify-center">
+                                    <iframe src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F733498279724892%2F&show_text=false&width=267&t=0" width="267" height="476" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Reel 2 -->
+                        <div class="flex justify-center transition-transform hover:-translate-y-2 duration-300">
+                            <div class="relative w-[287px] h-[496px] bg-black rounded-[40px] shadow-2xl border-[10px] border-charcoal ring-1 ring-white/10 overflow-hidden flex-shrink-0">
+                                <div class="absolute top-0 inset-x-0 w-[120px] h-[20px] bg-charcoal rounded-b-xl mx-auto z-20"></div>
+                                <div class="w-full h-full rounded-[30px] overflow-hidden relative z-10 bg-[#1a1a1a] flex items-center justify-center">
+                                    <iframe src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F709733405349039%2F&show_text=false&width=267&t=0" width="267" height="476" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Reel 3 -->
+                        <div class="flex justify-center transition-transform hover:-translate-y-2 duration-300">
+                            <div class="relative w-[287px] h-[496px] bg-black rounded-[40px] shadow-2xl border-[10px] border-charcoal ring-1 ring-white/10 overflow-hidden flex-shrink-0">
+                                <div class="absolute top-0 inset-x-0 w-[120px] h-[20px] bg-charcoal rounded-b-xl mx-auto z-20"></div>
+                                <div class="w-full h-full rounded-[30px] overflow-hidden relative z-10 bg-[#1a1a1a] flex items-center justify-center">
+                                    <iframe src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F974335247968324%2F&show_text=false&width=267&t=0" width="267" height="476" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Graphics Row: Facebook Post Mockups -->
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto mb-24">
+                        <!-- Post 1 -->
+                        <div class="bg-white rounded-[10px] border border-gray-200 overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300">
+                            <div class="flex items-center gap-3 px-3.5 py-3">
+                                <div class="w-[38px] h-[38px] rounded-full flex items-center justify-center text-white text-[13px] font-bold shrink-0" style="background-color: #10B981">HW</div>
+                                <div class="flex-1">
+                                    <div class="font-bold text-[#050505] text-sm leading-tight">Health & Wellness</div>
+                                    <div class="text-xs text-[#65676b] mt-0.5">Mar 12 &middot; 🌐</div>
+                                </div>
+                            </div>
+                            <img class="w-full aspect-square object-cover" src="assets/organic-14.jpg" alt="Post">
+                            <div class="px-3.5 py-3 text-[13px] text-[#050505] leading-snug flex-1">
+                                Rejuvenate your mind and spirit. Our holistic approach ensures you find balance in every step of your journey.
+                                <span class="block text-gold mt-1 text-xs">#HolisticHealth #WellnessJourney #Balance</span>
+                            </div>
+                            <div class="px-3.5 py-2.5 flex justify-between items-center border-t border-gray-100 text-xs text-[#65676b]">
+                                <div class="flex items-center gap-1.5">
+                                    <div class="flex items-center"><div class="w-[18px] h-[18px] rounded-full bg-[#1877f2] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">👍</div><div class="w-[18px] h-[18px] rounded-full bg-[#f33e58] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">❤️</div></div>
+                                    <span>342</span>
+                                </div>
+                                <span>45 comments &middot; 88 shares</span>
+                            </div>
+                            <div class="px-2 py-2 flex items-center justify-between border-t border-gray-100">
+                                <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">👍 Like</button>
+                                <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">💬 Comment</button>
+                                <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">↗ Share</button>
+                            </div>
+                        </div>
+
+                        <!-- Post 2 -->
+                        <div class="bg-white rounded-[10px] border border-gray-200 overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300">
+                            <div class="flex items-center gap-3 px-3.5 py-3">
+                                <div class="w-[38px] h-[38px] rounded-full flex items-center justify-center text-white text-[13px] font-bold shrink-0" style="background-color: #10B981">HW</div>
+                                <div class="flex-1">
+                                    <div class="font-bold text-[#050505] text-sm leading-tight">Health & Wellness</div>
+                                    <div class="text-xs text-[#65676b] mt-0.5">Mar 15 &middot; 🌐</div>
+                                </div>
+                            </div>
+                            <img class="w-full aspect-square object-cover" src="assets/organic-15.jpg" alt="Post">
+                            <div class="px-3.5 py-3 text-[13px] text-[#050505] leading-snug flex-1">
+                                Proper nutrition is the foundation of energy. Fuel your body with the right choice of organic goodness today!
+                                <span class="block text-gold mt-1 text-xs">#NutritionFirst #OrganicLiving #FuelYourBody</span>
+                            </div>
+                            <div class="px-3.5 py-2.5 flex justify-between items-center border-t border-gray-100 text-xs text-[#65676b]">
+                                <div class="flex items-center gap-1.5">
+                                    <div class="flex items-center"><div class="w-[18px] h-[18px] rounded-full bg-[#1877f2] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">👍</div><div class="w-[18px] h-[18px] rounded-full bg-[#f33e58] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">❤️</div><div class="w-[18px] h-[18px] rounded-full bg-[#f7b928] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">😮</div></div>
+                                    <span>511</span>
+                                </div>
+                                <span>63 comments &middot; 112 shares</span>
+                            </div>
+                            <div class="px-2 py-2 flex items-center justify-between border-t border-gray-100">
+                                <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">👍 Like</button>
+                                <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">💬 Comment</button>
+                                <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">↗ Share</button>
+                            </div>
+                        </div>
+
+                        <!-- Post 3 -->
+                        <div class="bg-white rounded-[10px] border border-gray-200 overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300">
+                            <div class="flex items-center gap-3 px-3.5 py-3">
+                                <div class="w-[38px] h-[38px] rounded-full flex items-center justify-center text-white text-[13px] font-bold shrink-0" style="background-color: #10B981">HW</div>
+                                <div class="flex-1">
+                                    <div class="font-bold text-[#050505] text-sm leading-tight">Health & Wellness</div>
+                                    <div class="text-xs text-[#65676b] mt-0.5">Mar 20 &middot; 🌐</div>
+                                </div>
+                            </div>
+                            <img class="w-full aspect-square object-cover" src="assets/organic-16.jpg" alt="Post">
+                            <div class="px-3.5 py-3 text-[13px] text-[#050505] leading-snug flex-1">
+                                Strength and flexibility start with consistency. Join our 30-day challenge and transform your physical health!
+                                <span class="block text-gold mt-1 text-xs">#30DayChallenge #PhysicalHealth #ConsistencyIsKey</span>
+                            </div>
+                            <div class="px-3.5 py-2.5 flex justify-between items-center border-t border-gray-100 text-xs text-[#65676b]">
+                                <div class="flex items-center gap-1.5">
+                                    <div class="flex items-center"><div class="w-[18px] h-[18px] rounded-full bg-[#1877f2] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">👍</div><div class="w-[18px] h-[18px] rounded-full bg-[#f33e58] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">❤️</div><div class="w-[18px] h-[18px] rounded-full bg-[#f7b928] border-2 border-white flex items-center justify-center text-[9px] relative z-10 -ml-1 first:ml-0">🔥</div></div>
+                                    <span>634</span>
+                                </div>
+                                <span>122 comments &middot; 245 shares</span>
+                            </div>
+                            <div class="px-2 py-2 flex items-center justify-between border-t border-gray-100">
+                                <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">👍 Like</button>
+                                <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">💬 Comment</button>
+                                <button class="flex-1 py-1.5 rounded-md text-[13px] font-semibold text-[#65676b] hover:bg-gray-100 hover:text-gold transition-colors">↗ Share</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    </div>
+                </section>
+
+                <!-- Section 4: Jewelry -->
+                <section id="jewelry" class="opacity-0 transition-all duration-1000 transform translate-y-10 mt-32" style="display: none;">
+                    <h2 class="text-3xl md:text-4xl font-serif text-charcoal mb-12 text-center uppercase tracking-widest">Jewelry</h2>
+                    
+                    <!-- Video Row: Local MP4 Reels -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 max-w-5xl mx-auto mb-20">
+                        <!-- Video 1 -->
+                        <div class="flex justify-center transition-transform hover:-translate-y-2 duration-300">
+                            <div class="relative w-[287px] h-[496px] bg-black rounded-[40px] shadow-2xl border-[10px] border-charcoal ring-1 ring-white/10 overflow-hidden flex-shrink-0">
+                                <div class="absolute top-0 inset-x-0 w-[120px] h-[20px] bg-charcoal rounded-b-xl mx-auto z-20"></div>
+                                <video class="w-full h-full object-cover rounded-[30px] relative z-10" poster="" controls playsinline>
+                                    <source src="assets/video-1.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                        <!-- Video 2 -->
+                        <div class="flex justify-center transition-transform hover:-translate-y-2 duration-300">
+                            <div class="relative w-[287px] h-[496px] bg-black rounded-[40px] shadow-2xl border-[10px] border-charcoal ring-1 ring-white/10 overflow-hidden flex-shrink-0">
+                                <div class="absolute top-0 inset-x-0 w-[120px] h-[20px] bg-charcoal rounded-b-xl mx-auto z-20"></div>
+                                <video class="w-full h-full object-cover rounded-[30px] relative z-10" poster="" controls playsinline>
+                                    <source src="assets/video-2.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                        <!-- Video 3 -->
+                        <div class="flex justify-center transition-transform hover:-translate-y-2 duration-300">
+                            <div class="relative w-[287px] h-[496px] bg-black rounded-[40px] shadow-2xl border-[10px] border-charcoal ring-1 ring-white/10 overflow-hidden flex-shrink-0">
+                                <div class="absolute top-0 inset-x-0 w-[120px] h-[20px] bg-charcoal rounded-b-xl mx-auto z-20"></div>
+                                <video class="w-full h-full object-cover rounded-[30px] relative z-10" poster="" controls playsinline>
+                                    <source src="assets/video-3.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Graphics Row: Instagram Post Mockups -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto mb-24">
+                        <!-- Instagram Post 1 -->
+                        <div class="bg-white border border-gray-100 flex flex-col shadow-sm hover:shadow-xl transition-shadow duration-300">
+                            <div class="flex items-center justify-between px-3 py-2.5">
+                                <div class="flex items-center gap-2.5">
+                                    <div class="w-8 h-8 rounded-full bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] p-[1.5px]">
+                                        <div class="w-full h-full rounded-full bg-white flex items-center justify-center text-[10px] font-bold text-charcoal">MD</div>
+                                    </div>
+                                    <div class="flex flex-col justify-center">
+                                        <div class="text-[13px] font-bold text-[#262626] leading-none">Mara Diamonds</div>
+                                        <div class="text-[11px] text-[#262626] mt-0.5 leading-none">Original Audio</div>
+                                    </div>
+                                </div>
+                                <svg class="w-4 h-4 text-[#262626]" fill="currentColor" viewBox="0 0 24 24"><path d="M12 8.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3Zm0 5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3Zm0-10a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3Z"/></svg>
+                            </div>
+                            <img class="w-full aspect-square object-cover" src="assets/organic-17.jpg" alt="Jewelry Post">
+                            <div class="flex items-center justify-between px-3.5 py-3">
+                                <div class="flex items-center gap-4">
+                                    <svg class="w-6 h-6 text-[#262626] hover:text-[#8e8e8e] transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78v0Z"/></svg>
+                                    <svg class="w-6 h-6 text-[#262626] hover:text-[#8e8e8e] transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 1 1-7.6-14.7 8.38 8.38 0 0 1 3.8.9L21 3l-1.5 5.5Z"/></svg>
+                                    <svg class="w-6 h-6 text-[#262626] hover:text-[#8e8e8e] transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z"/></svg>
+                                </div>
+                                <svg class="w-6 h-6 text-[#262626] hover:text-[#8e8e8e] transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m19 21-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16Z"/></svg>
+                            </div>
+                            <div class="px-3.5 pb-4">
+                                <div class="text-[13px] font-bold text-[#262626] mb-1">1,432 likes</div>
+                                <div class="text-[13px] text-[#262626] leading-snug">
+                                    <span class="font-bold mr-1">maradiamonds</span> Timeless elegance from our latest bespoke collection.
+                                    <span class="block text-[#00376b] mt-1">#MaraDiamonds #LuxuryJewelry #BespokeDesign</span>
+                                </div>
+                                <div class="text-[11px] text-[#8e8e8e] uppercase mt-2">March 25</div>
+                            </div>
+                        </div>
+
+                        <!-- Instagram Post 2 -->
+                        <div class="bg-white border border-gray-100 flex flex-col shadow-sm hover:shadow-xl transition-shadow duration-300">
+                            <div class="flex items-center justify-between px-3 py-2.5">
+                                <div class="flex items-center gap-2.5">
+                                    <div class="w-8 h-8 rounded-full bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] p-[1.5px]">
+                                        <div class="w-full h-full rounded-full bg-white flex items-center justify-center text-[10px] font-bold text-charcoal">MD</div>
+                                    </div>
+                                    <div class="flex flex-col justify-center">
+                                        <div class="text-[13px] font-bold text-[#262626] leading-none">Mara Diamonds</div>
+                                        <div class="text-[11px] text-[#262626] mt-0.5 leading-none">The Artisan's Atelier</div>
+                                    </div>
+                                </div>
+                                <svg class="w-4 h-4 text-[#262626]" fill="currentColor" viewBox="0 0 24 24"><path d="M12 8.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3Zm0 5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3Zm0-10a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3Z"/></svg>
+                            </div>
+                            <img class="w-full aspect-square object-cover" src="assets/organic-18.jpg" alt="Jewelry Post">
+                            <div class="flex items-center justify-between px-3.5 py-3">
+                                <div class="flex items-center gap-4">
+                                    <svg class="w-6 h-6 text-[#262626] hover:text-[#8e8e8e] transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78v0Z"/></svg>
+                                    <svg class="w-6 h-6 text-[#262626] hover:text-[#8e8e8e] transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 1 1-7.6-14.7 8.38 8.38 0 0 1 3.8.9L21 3l-1.5 5.5Z"/></svg>
+                                    <svg class="w-6 h-6 text-[#262626] hover:text-[#8e8e8e] transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z"/></svg>
+                                </div>
+                                <svg class="w-6 h-6 text-[#262626] hover:text-[#8e8e8e] transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m19 21-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16Z"/></svg>
+                            </div>
+                            <div class="px-3.5 pb-4">
+                                <div class="text-[13px] font-bold text-[#262626] mb-1">982 likes</div>
+                                <div class="text-[13px] text-[#262626] leading-snug">
+                                    <span class="font-bold mr-1">maradiamonds</span> Crafting brilliance, one diamond at a time.
+                                    <span class="block text-[#00376b] mt-1">#DiamondCraft #FineJewelry #TheArtOfLuxe</span>
+                                </div>
+                                <div class="text-[11px] text-[#8e8e8e] uppercase mt-2">March 28</div>
+                            </div>
+                        </div>
+
+                        <!-- Instagram Post 3 -->
+                        <div class="bg-white border border-gray-100 flex flex-col shadow-sm hover:shadow-xl transition-shadow duration-300">
+                            <div class="flex items-center justify-between px-3 py-2.5">
+                                <div class="flex items-center gap-2.5">
+                                    <div class="w-8 h-8 rounded-full bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] p-[1.5px]">
+                                        <div class="w-full h-full rounded-full bg-white flex items-center justify-center text-[10px] font-bold text-charcoal">MD</div>
+                                    </div>
+                                    <div class="flex flex-col justify-center">
+                                        <div class="text-[13px] font-bold text-[#262626] leading-none">Mara Diamonds</div>
+                                        <div class="text-[11px] text-[#262626] mt-0.5 leading-none">Diamond District</div>
+                                    </div>
+                                </div>
+                                <svg class="w-4 h-4 text-[#262626]" fill="currentColor" viewBox="0 0 24 24"><path d="M12 8.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3Zm0 5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3Zm0-10a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3Z"/></svg>
+                            </div>
+                            <img class="w-full aspect-square object-cover" src="assets/organic-19.jpg" alt="Jewelry Post">
+                            <div class="flex items-center justify-between px-3.5 py-3">
+                                <div class="flex items-center gap-4">
+                                    <svg class="w-6 h-6 text-[#262626] hover:text-[#8e8e8e] transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78v0Z"/></svg>
+                                    <svg class="w-6 h-6 text-[#262626] hover:text-[#8e8e8e] transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 1 1-7.6-14.7 8.38 8.38 0 0 1 3.8.9L21 3l-1.5 5.5Z"/></svg>
+                                    <svg class="w-6 h-6 text-[#262626] hover:text-[#8e8e8e] transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z"/></svg>
+                                </div>
+                                <svg class="w-6 h-6 text-[#262626] hover:text-[#8e8e8e] transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m19 21-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16Z"/></svg>
+                            </div>
+                            <div class="px-3.5 pb-4">
+                                <div class="text-[13px] font-bold text-[#262626] mb-1">2,105 likes</div>
+                                <div class="text-[13px] text-[#262626] leading-snug">
+                                    <span class="font-bold mr-1">maradiamonds</span> A piece of forever. Find your spark at Mara Diamonds.
+                                    <span class="block text-[#00376b] mt-1">#DiamondsAreForever #StatementJewelry #SignaturePieces</span>
+                                </div>
+                                <div class="text-[11px] text-[#8e8e8e] uppercase mt-2">April 2</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- VIEW LESS Button -->
+                    <div id="viewLessContainer" class="mt-24 text-center opacity-0 transition-all duration-700 transform translate-y-10" style="display: none;">
+                        <button id="viewLessBtn" class="border border-charcoal/20 px-12 py-5 text-sm font-bold tracking-[0.3em] uppercase hover:bg-charcoal hover:text-white transition-all shadow-xl flex items-center gap-4 mx-auto group">
+                            VIEW LESS
+                            <svg class="w-5 h-5 group-hover:-translate-y-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"></path></svg>
+                        </button>
+                    </div>
+                </section>
+
+            </div>
+    </main>
+
+<footer class="bg-transparent py-20 px-6 border-t border-charcoal/5 mt-auto">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
+            <div class="text-3xl font-serif font-bold tracking-tighter">
+                RH<span class="text-gold">.</span>
+            </div>
+            <div class="flex gap-10 text-xs font-bold tracking-[0.2em] uppercase text-[#1a1a1a]">
+                <a href="#" class="hover:text-gold transition-colors">LinkedIn</a>
+                <a href="#" class="hover:text-gold transition-colors">Twitter</a>
+                <a href="#" class="hover:text-gold transition-colors">Instagram</a>
+            </div>
+            <div class="text-xs text-[#1a1a1a] font-light">
+                &copy; 2026 ROCHELLE HEMBRA. ALL RIGHTS RESERVED.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        const btn = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+        const triggers = document.querySelectorAll('.accordion-trigger');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        triggers.forEach(trigger => {
+            trigger.addEventListener('click', () => {
+                const parent = trigger.parentElement;
+                parent.classList.toggle('accordion-active');
+            });
+        });
+
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Portfolio Reveal Logic
+        const viewAllBtn = document.getElementById('viewAllBtn');
+        const viewAllContainer = document.getElementById('viewAllContainer');
+        const viewLessBtn = document.getElementById('viewLessBtn');
+        const viewLessContainer = document.getElementById('viewLessContainer');
+        const goldOverlay = document.getElementById('goldOverlay');
+        const reelsGrid = document.getElementById('masterGalleryContainer');
+        const execSection = document.getElementById('executive-coaching');
+        const healthSection = document.getElementById('health-wellness');
+        const jewelrySection = document.getElementById('jewelry');
+        const realEstateSection = document.getElementById('real-estate');
+        const peekContainer = document.getElementById('peekContainer');
+
+        if (viewAllBtn) {
+            viewAllBtn.addEventListener('click', () => {
+                // Fade out overlay and VIEW ALL button
+                if (goldOverlay) goldOverlay.style.opacity = '0';
+                viewAllContainer.style.opacity = '0';
+                viewAllContainer.style.transform = 'translate(-50%, 20px)';
+                
+                setTimeout(() => {
+                    if (goldOverlay) goldOverlay.style.display = 'none';
+                    viewAllContainer.style.display = 'none';
+                }, 700);
+
+                // Reveal full grid
+                if (reelsGrid) {
+                    reelsGrid.style.maxHeight = 'none';
+                }
+
+                // Reveal sections
+                [realEstateSection, execSection, healthSection, jewelrySection].forEach(section => {
+                    if (section) {
+                        section.style.display = 'block';
+                        setTimeout(() => {
+                            section.classList.remove('opacity-0', 'translate-y-10');
+                            section.classList.add('opacity-100', 'translate-y-0');
+                        }, 50);
+                    }
+                });
+
+                // Show VIEW LESS button
+                if (viewLessContainer) {
+                    viewLessContainer.style.display = 'block';
+                    setTimeout(() => {
+                        viewLessContainer.classList.remove('opacity-0', 'translate-y-10');
+                        viewLessContainer.classList.add('opacity-100', 'translate-y-0');
+                    }, 600);
+                }
+            });
+        }
+
+        if (viewLessBtn) {
+            viewLessBtn.addEventListener('click', () => {
+                // Scroll to top of gallery
+                peekContainer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+                setTimeout(() => {
+                    // Hide sections
+                    [realEstateSection, execSection, healthSection, jewelrySection].forEach(section => {
+                        if (section) {
+                            section.classList.add('opacity-0', 'translate-y-10');
+                            section.classList.remove('opacity-100', 'translate-y-0');
+                            setTimeout(() => {
+                                section.style.display = 'none';
+                            }, 700);
+                        }
+                    });
+
+                    // Hide VIEW LESS button
+                    viewLessContainer.classList.add('opacity-0', 'translate-y-10');
+                    viewLessContainer.classList.remove('opacity-100', 'translate-y-0');
+                    setTimeout(() => {
+                        viewLessContainer.style.display = 'none';
+                    }, 700);
+
+                    // No max-height reset needed as sections are display: none
+
+                    // Show VIEW ALL button
+                    viewAllContainer.style.display = 'block';
+                    setTimeout(() => {
+                        viewAllContainer.style.opacity = '1';
+                        viewAllContainer.style.transform = 'translateY(0)';
+                    }, 50);
+                }, 600);
+            });
+        }
+    </script>
+    
+
+</body>
+</html>
