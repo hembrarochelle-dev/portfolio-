@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Video Strategies | Strategic Growth Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'off-white': '#F9F9F9',
+                        'charcoal': '#1A1A1A',
+                        'gold': '#C5A059',
+                        'gold-light': '#D4B880',
+                    },
+                    fontFamily: {
+                        'serif': ['"Playfair Display"', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #F9F9F9; color: #1A1A1A; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .nav-link { position: relative; transition: color 0.3s ease; }
+        .nav-link::after { content: ''; position: absolute; width: 0; height: 1px; bottom: -2px; left: 0; background-color: #C5A059; transition: width 0.3s ease; }
+        .nav-link:hover::after { width: 100%; }
+        .video-container { border-radius: 0.75rem; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .dropdown-menu { visibility: hidden; opacity: 0; transform: translateY(-10px); transition: all 0.3s ease; pointer-events: none; }
+        .group:hover .dropdown-menu { visibility: visible; opacity: 1; transform: translateY(0); pointer-events: auto; }
+        .mobile-accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; }
+        .mobile-accordion.active .mobile-accordion-content { max-height: 500px; }
+    </style>
+</head>
+
+<body class="bg-off-white text-charcoal">
+
+    <!-- Navigation Bar -->
+    <nav class="fixed w-full z-50 bg-off-white/90 backdrop-blur-md border-b border-charcoal/5">
+        <div class="max-w-7xl mx-auto px-6 h-24 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-serif tracking-tighter hover:opacity-70 transition-opacity">RH.</a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center space-x-8 text-xs font-bold tracking-widest uppercase">
+                <a href="index.html" class="nav-link text-charcoal/70 hover:text-gold transition-colors">Home</a>
+                <a href="testimonials.html" class="nav-link text-charcoal/70 hover:text-gold transition-colors">Testimonials</a>
+
+                <!-- Social Media Dropdown -->
+                <div class="relative group h-24 flex items-center">
+                    <button class="nav-link text-gold flex items-center gap-1">
+                        Social Media <svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                    </button>
+                    <div class="dropdown-menu absolute top-24 left-0 w-56 bg-white border border-charcoal/5 shadow-xl py-4">
+                        <a href="organic.html" class="block px-6 py-2 text-[10px] hover:text-gold transition-colors">Organic</a>
+                        <a href="analytics.html" class="block px-6 py-2 text-[10px] hover:text-gold transition-colors">Insights & Analytics</a>
+                        <a href="wellness-case-study.html" class="block px-6 py-2 text-[10px] hover:text-gold transition-colors">1,200% Reach Growth</a>
+                        <a href="youtube-strategy.html" class="block px-6 py-2 text-[10px] text-gold font-bold">YouTube Video Strategies</a>
+                    </div>
+                </div>
+
+                <!-- SEO Dropdown -->
+                <div class="relative group h-24 flex items-center">
+                    <button class="nav-link text-charcoal/70 hover:text-gold transition-colors flex items-center gap-1">
+                        SEO <svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                    </button>
+                    <div class="dropdown-menu absolute top-24 left-0 w-56 bg-white border border-charcoal/5 shadow-xl py-4">
+                        <div class="px-6 py-2 text-[8px] text-charcoal/40 font-bold uppercase tracking-[0.2em] pointer-events-none">Case Studies</div>
+                        <a href="local-seo.html" class="block px-6 py-2 text-[10px] hover:text-gold transition-colors">Local SEO Case Study 1</a>
+                        <a href="seo-case-study-2.html" class="block px-6 py-2 text-[10px] hover:text-gold transition-colors">Local SEO Case Study 2</a>
+                        <a href="funnels-ad-copy.html" class="block px-6 py-2 text-[10px] hover:text-gold transition-colors">Funnels & Ad Copy</a>
+                        <a href="google-ads.html" class="block px-6 py-2 text-[10px] hover:text-gold transition-colors">Google Ads</a>
+                    </div>
+                </div>
+
+                <div class="relative group h-24 flex items-center">
+                    <button class="nav-link text-charcoal/70 hover:text-gold transition-colors flex items-center gap-1">
+                        Web Development <svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                    </button>
+                    <div class="dropdown-menu absolute top-24 left-0 w-48 bg-white border border-charcoal/5 shadow-xl py-4">
+                        <a href="uiux-coming-soon.html" class="block px-6 py-2 text-[10px] hover:text-gold transition-colors">UI/UX (Coming Soon)</a>
+                        <a href="portfolio-development.html" class="block px-6 py-2 text-[10px] hover:text-gold transition-colors">Websites</a>
+                    </div>
+                </div>
+
+                <a href="tools.html" class="nav-link text-charcoal/70 hover:text-gold transition-colors">Tools</a>
+            </div>
+
+            <a href="contact.html" class="hidden lg:block border border-charcoal/20 px-6 py-2 text-xs font-bold tracking-widest uppercase hover:bg-charcoal hover:text-white transition-colors">Contact</a>
+        </div>
+    </nav>
+
+    <main class="pt-40 pb-24 px-6">
+        <!-- Hero Section -->
+        <section class="max-w-[900px] mx-auto mb-32 animate-fade-in">
+            <div class="text-center mb-12">
+                <span class="text-gold font-medium tracking-[0.4em] uppercase text-xs block mb-4">Social Media Portfolio</span>
+                <h1 class="text-4xl md:text-6xl font-serif text-charcoal mb-8">YouTube <span class="italic text-gold">Videos</span></h1>
+            </div>
+            <div class="video-container aspect-video w-full bg-black">
+                <video class="w-full h-full object-cover" controls playsinline>
+                    <source src="YouTube%20Videos.mov" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </section>
+
+        <!-- Narrative Section -->
+        <section class="max-w-4xl mx-auto mb-32 space-y-12">
+            <div class="text-center">
+                <h2 class="text-2xl md:text-4xl font-serif text-charcoal leading-tight">KabayanXpress: Data-Driven Video Production & Authority Building</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-12 text-sm leading-relaxed font-light text-charcoal/70">
+                <div class="space-y-4">
+                    <h4 class="text-gold font-bold uppercase tracking-widest text-[10px]">Project Overview</h4>
+                    <p>Strategic video content development focused on the KabayanXpress initiative, targeting Overseas Filipino Workers (OFWs) through data-backed information and authority-building narratives.</p>
+                </div>
+                <div class="space-y-4">
+                    <h4 class="text-gold font-bold uppercase tracking-widest text-[10px]">Process</h4>
+                    <p>Conducting deep-dive OFW research and synthesizing DMW (Department of Migrant Workers) information to ensure factual precision and high engagement levels across production workflows.</p>
+                </div>
+                <div class="space-y-4">
+                    <h4 class="text-gold font-bold uppercase tracking-widest text-[10px]">Objective</h4>
+                    <p>Executing a 3-in-1 creative role—handling research, scriptwriting, and video editing—to produce cohesive, high-impact video assets that drive user trust and community reach.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grid Section -->
+        <section class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h3 class="text-gold font-medium tracking-[0.4em] uppercase text-xs block mb-4 italic">The Campaign</h3>
+                <h2 class="text-3xl md:text-5xl font-serif text-charcoal">Supporting Content & Campaign Highlights</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <!-- Video 1 -->
+                <div class="video-container aspect-video w-full bg-black">
+                    <iframe class="w-full h-full" src="https://www.youtube.com/embed/rD5vJS2KhLQ?si=sYvv_mEXb4ifJ4Tm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                <!-- Video 2 -->
+                <div class="video-container aspect-video w-full bg-black">
+                    <iframe class="w-full h-full" src="https://www.youtube.com/embed/WeASJ3HQxL8?si=hqUv4mzP8yiXPBR6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                <!-- Video 3 -->
+                <div class="video-container aspect-video w-full bg-black">
+                    <iframe class="w-full h-full" src="https://www.youtube.com/embed/bl8UPcaBULo?si=C1mz49e46sAPOuH-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                <!-- Video 4 -->
+                <div class="video-container aspect-video w-full bg-black">
+                    <iframe class="w-full h-full" src="https://www.youtube.com/embed/LyKWwrgVzRk?si=7BAJiL3EWXISleCF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-charcoal/5 text-center text-[10px] font-bold uppercase tracking-[0.3em] text-charcoal/40">
+        &copy; 2026 Strategic Growth Portfolio. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
