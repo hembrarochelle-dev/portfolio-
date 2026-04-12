@@ -380,33 +380,15 @@
         <!-- Video Section -->
         <section class="max-w-7xl mx-auto px-6 py-24">
             <div class="max-w-5xl mx-auto animate-fade-in" style="animation-delay: 1s">
-                <div
-                    class="relative aspect-video w-full overflow-hidden bg-black rounded-lg shadow-2xl border border-charcoal/10 group">
-                    <video id="intro-video" class="absolute inset-0 w-full h-full object-cover" controls
-                        preload="metadata"
-                        onplay="document.getElementById('video-overlay').classList.add('opacity-0', 'pointer-events-none')"
-                        onpause="document.getElementById('video-overlay').classList.remove('opacity-0', 'pointer-events-none')">
-                        <source src="intro-video.mov" type="video/mp4">
-                        <source src="intro-video.mov" type="video/quicktime">
-                        Your browser does not support the video tag.
-                    </video>
-
-                    <!-- Blurry Overlay + Play Button -->
-                    <div id="video-overlay"
-                        class="absolute inset-0 z-10 flex flex-col items-center justify-center bg-black/40 backdrop-blur-md cursor-pointer transition-all duration-500"
-                        onclick="document.getElementById('intro-video').play()">
-
-                        <!-- Play Button UI -->
-                        <div
-                            class="w-20 h-20 bg-white/10 border border-white/20 backdrop-blur-lg rounded-full flex items-center justify-center shadow-2xl transition-transform duration-300 group-hover:scale-110 group-hover:bg-gold group-hover:border-gold">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-white ml-1 fill-current"
-                                viewBox="0 0 24 24">
-                                <path d="M8 5v14l11-7z" />
-                            </svg>
-                        </div>
-                        <span class="mt-6 text-white/90 font-sans tracking-[0.2em] uppercase text-xs font-semibold">Know
-                            me more!</span>
-                    </div>
+                <div class="relative aspect-video w-full overflow-hidden bg-black rounded-lg shadow-2xl border border-charcoal/10">
+                    <iframe 
+                        class="absolute inset-0 w-full h-full"
+                        src="https://www.youtube.com/embed/CVpGtmpx6_8?rel=0" 
+                        title="YouTube video player" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        allowfullscreen>
+                    </iframe>
                 </div>
                 <p class="text-center mt-8 font-serif italic text-charcoal/50 text-base md:text-lg">
                     A brief introduction to my strategic approach.
