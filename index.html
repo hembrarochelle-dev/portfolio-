@@ -136,6 +136,258 @@
         .accordion-active .accordion-content {
             max-height: 500px;
         }
+
+        /* Ambient Background Drift Animation */
+        @keyframes glowDrift {
+            0% {
+                transform: translate(-10%, -10%);
+            }
+            50% {
+                transform: translate(60%, 20%);
+            }
+            100% {
+                transform: translate(10%, 50%);
+            }
+        }
+        
+        /* Scroll-triggered reveal transitions */
+        .reveal-on-scroll {
+            opacity: 0 !important;
+            transform: translateY(20px) !important;
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out !important;
+        }
+        .reveal-on-scroll.revealed {
+            opacity: 1 !important;
+            transform: translateY(0) !important;
+        }
+        
+        .reveal-item {
+            opacity: 0 !important;
+            transform: translateY(15px) !important;
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out !important;
+        }
+        .reveal-on-scroll.revealed .reveal-item {
+            opacity: 1 !important;
+            transform: translateY(0) !important;
+        }
+
+        /* Infinite Scrolling Ticker Bar Styles */
+        .ticker-wrap {
+            background-color: #1A1A1A;
+            height: 36px;
+            overflow: hidden;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            box-sizing: border-box;
+        }
+        .ticker-content {
+            display: flex;
+            width: max-content;
+        }
+        .ticker-track {
+            display: flex;
+            align-items: center;
+            animation: ticker-animation 35s linear infinite;
+        }
+        .ticker-wrap:hover .ticker-track {
+            animation-play-state: paused;
+        }
+        .ticker-item {
+            color: #F9F9F9;
+            font-family: 'Inter', sans-serif;
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            white-space: nowrap;
+            padding: 0 10px;
+        }
+        .ticker-dot {
+            color: #C5A059;
+            font-size: 10px;
+            padding: 0 10px;
+        }
+        @keyframes ticker-animation {
+            0% {
+                transform: translate3d(0, 0, 0);
+            }
+            100% {
+                transform: translate3d(-100%, 0, 0);
+            }
+        }
+
+        /* Typewriter Cursor Blink */
+        @keyframes cursorBlink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+        .typewriter-cursor {
+            display: inline;
+            color: #b8964a;
+            font-weight: 300;
+            animation: cursorBlink 0.6s step-end infinite;
+        }
+        .typewriter-cursor.fade-out {
+            animation: cursorBlink 0.6s step-end 3, cursorFadeOut 0.4s ease-out 1.8s forwards;
+        }
+        @keyframes cursorFadeOut {
+            to { opacity: 0; }
+        }
+
+        /* Hero Video Background */
+        .hero-video-bg {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+            z-index: 0;
+        }
+        .hero-video-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.65);
+            z-index: 1;
+        }
+
+        /* Welcome Modal Styles */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.75);
+            z-index: 9999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.5s ease, visibility 0.5s ease;
+        }
+        .modal-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        .modal-box {
+            background-color: #1A1A1A;
+            width: 100%;
+            max-width: 480px;
+            padding: 48px;
+            box-sizing: border-box;
+            position: relative;
+            transform: scale(0.9);
+            transition: transform 0.5s ease;
+            margin: 20px;
+        }
+        .modal-overlay.active .modal-box {
+            transform: scale(1);
+        }
+        .modal-top-line {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: #C5A059;
+        }
+        .modal-close-x {
+            position: absolute;
+            top: 24px;
+            right: 24px;
+            background: none;
+            border: none;
+            color: rgba(249, 249, 249, 0.3);
+            font-size: 18px;
+            cursor: pointer;
+            line-height: 1;
+            transition: color 0.2s ease;
+        }
+        .modal-close-x:hover {
+            color: #F9F9F9;
+        }
+        .modal-eyebrow {
+            font-family: 'Inter', sans-serif;
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            color: #C5A059;
+            line-height: 1.2;
+        }
+        .modal-headline {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            font-weight: 500;
+            color: #F9F9F9;
+            margin-top: 12px;
+            line-height: 1.2;
+        }
+        .modal-subline {
+            font-family: 'Inter', sans-serif;
+            font-size: 12px;
+            font-weight: 300;
+            color: rgba(249, 249, 249, 0.6);
+            margin-top: 8px;
+            line-height: 1.4;
+        }
+        .modal-deliverables {
+            font-family: 'Inter', sans-serif;
+            font-size: 11px;
+            font-weight: 500;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: rgba(249, 249, 249, 0.4);
+            margin-top: 6px;
+            line-height: 1.4;
+        }
+        .modal-divider {
+            border: 0;
+            height: 1px;
+            background-color: rgba(249, 249, 249, 0.08);
+            margin: 28px 0;
+        }
+        .modal-buttons {
+            display: flex;
+            gap: 16px;
+            margin-top: 8px;
+        }
+        .modal-btn {
+            flex: 1;
+            text-align: center;
+            font-family: 'Inter', sans-serif;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            padding: 14px 28px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-sizing: border-box;
+            display: inline-block;
+            white-space: nowrap;
+        }
+        .modal-btn-filled {
+            background-color: #C5A059;
+            color: #1A1A1A;
+            border: none;
+        }
+        .modal-btn-filled:hover {
+            background-color: #D4B880;
+        }
+        .modal-btn-outline {
+            background-color: transparent;
+            border: 1px solid rgba(249, 249, 249, 0.2);
+            color: #F9F9F9;
+        }
+        .modal-btn-outline:hover {
+            border-color: #F9F9F9;
+            background-color: rgba(249, 249, 249, 0.05);
+        }
     </style>
 </head>
 
@@ -223,9 +475,8 @@
                     </button>
                     <div
                         class="dropdown-menu absolute top-20 left-0 w-48 bg-white border border-charcoal/5 shadow-xl py-4">
-                        <a href="uiux-coming-soon.html"
-                            class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">UI/UX
-                            (Coming Soon)</a>
+                        <a href="uiux.html"
+                            class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">UI/UX</a>
                         <a href="portfolio-development.html"
                             class="block px-6 py-2 text-[10px] hover:text-gold hover:bg-off-white transition-colors">Websites</a>
                     </div>
@@ -322,8 +573,8 @@
                         </svg>
                     </button>
                     <div class="accordion-content bg-charcoal/5">
-                        <a href="uiux-coming-soon.html"
-                            class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">UI/UX (Coming Soon)</a>
+                        <a href="uiux.html"
+                            class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">UI/UX</a>
                         <a href="portfolio-development.html"
                             class="block px-6 py-3 border-b border-charcoal/5 text-[9px]">Websites</a>
                     </div>
@@ -342,21 +593,28 @@
         <section id="home"
             class="relative min-h-screen flex flex-col justify-center pt-20 overflow-hidden bg-charcoal text-white">
 
+            <!-- Background Video -->
+            <video class="hero-video-bg" autoplay muted loop playsinline>
+                <source src="assets/homepage-hero.mp4" type="video/mp4">
+            </video>
+            <!-- Dark Overlay -->
+            <div class="hero-video-overlay"></div>
+
             <div class="flex-grow flex items-center justify-center px-6">
-                <div class="max-w-4xl text-center animate-fade-in relative z-10 w-full">
+                <div class="max-w-4xl text-center animate-fade-in relative z-10 w-full" style="position: relative; z-index: 2;">
                     <span class="text-gold font-medium tracking-[0.3em] uppercase text-sm block mb-6 animate-slide-up"
-                        style="animation-delay: 0.2s">Marketing &amp; SEO Specialist</span>
-                    <h1 class="text-6xl md:text-8xl font-serif font-medium leading-tight mb-8 animate-slide-up"
-                        style="animation-delay: 0.4s">
-                        Strategic SEO &amp; <br><span class="italic text-gold">Digital Marketing.</span>
+                        style="animation-delay: 0.2s; position: relative; z-index: 2;">Marketing &amp; SEO Specialist</span>
+                    <h1 id="hero-headline" class="text-6xl md:text-8xl font-serif font-medium leading-tight mb-8 animate-slide-up"
+                        style="animation-delay: 0.4s; position: relative; z-index: 2;">
+                        <span id="typewriter-line1" class="typewriter-line"></span><br><span id="typewriter-line2" class="italic text-gold typewriter-line"></span><span id="typewriter-cursor" class="typewriter-cursor">|</span>
                     </h1>
                     <p class="text-lg md:text-xl text-white/80 max-w-2xl mx-auto mb-10 font-light animate-slide-up"
-                        style="animation-delay: 0.6s">
+                        style="animation-delay: 0.6s; position: relative; z-index: 2;">
                         Elevating brands through data-driven insights, technical precision, and sophisticated visual
                         storytelling.
                     </p>
                     <div class="flex flex-col sm:flex-row items-center justify-center gap-4 animate-slide-up"
-                        style="animation-delay: 0.8s">
+                        style="animation-delay: 0.8s; position: relative; z-index: 2;">
                         <a href="https://calendar.app.google/vtZ5pcv2rukyY9pw8" target="_blank"
                             class="btn-gold px-10 py-4 text-sm font-bold tracking-widest uppercase text-center block w-full sm:w-auto">
                             Book a Call
@@ -367,7 +625,7 @@
 
             <!-- Static Service Strip placed at the absolute bottom -->
             <div
-                class="w-full bg-charcoal border-t border-b border-white/10 py-5 text-sm font-sans font-medium tracking-wide text-white/80 flex justify-center items-center mt-auto">
+                class="w-full bg-charcoal border-t border-b border-white/10 py-5 text-sm font-sans font-medium tracking-wide text-white/80 flex justify-center items-center mt-auto relative z-50">
                 <div class="flex flex-wrap justify-center items-center gap-3 sm:gap-6 px-6 text-center">
                     <span>SEO</span>
                     <span class="text-gold">&bull;</span>
@@ -376,6 +634,40 @@
                     <span>Pay-Per-Click</span>
                     <span class="text-gold">&bull;</span>
                     <span>AI-Marketing Execution</span>
+                </div>
+            </div>
+
+            <!-- Infinite Scrolling Ticker Bar -->
+            <div class="ticker-wrap w-full relative z-50">
+                <div class="ticker-content flex whitespace-nowrap">
+                    <div class="ticker-track flex items-center">
+                        <span class="ticker-item">Featured Work</span>
+                        <span class="ticker-dot">&bull;</span>
+                        <span class="ticker-item">FIFA World Cup 2026</span>
+                        <span class="ticker-dot">&bull;</span>
+                        <span class="ticker-item">Real Estate</span>
+                        <span class="ticker-dot">&bull;</span>
+                        <span class="ticker-item">Jewellery</span>
+                        <span class="ticker-dot">&bull;</span>
+                        <span class="ticker-item">Pond Shop</span>
+                        <span class="ticker-dot">&bull;</span>
+                        <span class="ticker-item">Health & Wellness</span>
+                        <span class="ticker-dot">&bull;</span>
+                    </div>
+                    <div class="ticker-track flex items-center" aria-hidden="true">
+                        <span class="ticker-item">Featured Work</span>
+                        <span class="ticker-dot">&bull;</span>
+                        <span class="ticker-item">FIFA World Cup 2026</span>
+                        <span class="ticker-dot">&bull;</span>
+                        <span class="ticker-item">Real Estate</span>
+                        <span class="ticker-dot">&bull;</span>
+                        <span class="ticker-item">Jewellery</span>
+                        <span class="ticker-dot">&bull;</span>
+                        <span class="ticker-item">Pond Shop</span>
+                        <span class="ticker-dot">&bull;</span>
+                        <span class="ticker-item">Health & Wellness</span>
+                        <span class="ticker-dot">&bull;</span>
+                    </div>
                 </div>
             </div>
         </section>
@@ -389,12 +681,12 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-16 items-stretch">
                 <div
                     class="bg-white/60 backdrop-blur-md border border-charcoal/5 rounded-2xl shadow-[0_8px_30px_rgba(0,0,0,0.04)] flex items-center justify-center overflow-hidden transition-transform hover:-translate-y-1 h-[350px] lg:h-[450px]">
-                    <img src="google-analytics-cert.png" alt="Google Analytics Certification"
+                    <img src="assets/google-analytics-cert.png" alt="Google Analytics Certification"
                         class="w-full h-full object-contain p-4 rounded-2xl">
                 </div>
                 <div
                     class="bg-white/60 backdrop-blur-md border border-charcoal/5 rounded-2xl shadow-[0_8px_30px_rgba(0,0,0,0.04)] flex items-center justify-center overflow-hidden transition-transform hover:-translate-y-1 h-[350px] lg:h-[450px]">
-                    <img src="ft-set-cert.png" alt="FT SET Certification"
+                    <img src="assets/ft-set-cert.png" alt="FT SET Certification"
                         class="w-full h-full object-contain p-4 rounded-2xl">
                 </div>
             </div>
@@ -404,14 +696,14 @@
         <section class="max-w-7xl mx-auto px-6 py-24">
             <div class="max-w-5xl mx-auto animate-fade-in" style="animation-delay: 1s">
                 <div class="relative aspect-video w-full overflow-hidden bg-black rounded-lg shadow-2xl border border-charcoal/10">
-                    <iframe 
-                        class="absolute inset-0 w-full h-full"
-                        src="https://www.youtube.com/embed/xnmzEev-gOQ?rel=0" 
-                        title="YouTube video player" 
-                        frameborder="0" 
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                        allowfullscreen>
-                    </iframe>
+                    <video 
+                        class="absolute inset-0 w-full h-full object-cover"
+                        controls
+                        playsinline>
+                        <source src="assets/Intro-video.mp4" type="video/mp4">
+                        <source src="assets/intro-video.mov" type="video/quicktime">
+                        Your browser does not support the video tag.
+                    </video>
                 </div>
                 <p class="text-center mt-8 font-serif italic text-charcoal/50 text-base md:text-lg">
                     A brief introduction to my strategic approach.
@@ -427,7 +719,7 @@
                     <div class="relative group animate-fade-in">
                         <div class="absolute -top-10 -left-10 w-40 h-40 border-l border-t border-gold/30"></div>
                         <div class="relative overflow-hidden rounded-sm shadow-2xl">
-                            <img src="elle-headshot-replacement.jpg" alt="Rochelle Elle Hembra"
+                            <img src="assets/elle-headshot-replacement.jpg" alt="Rochelle Elle Hembra"
                                 class="w-full h-auto object-cover">
                         </div>
                         <div class="absolute -bottom-6 -right-6 w-32 h-32 border-r border-b border-gold/30"></div>
@@ -493,8 +785,8 @@
                     <div class="relative group animate-fade-in" style="animation-delay: 0.3s">
                         <div class="flex flex-col items-center lg:items-end">
                             <div
-                                class="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-white shadow-2xl mb-8">
-                                <img src="amanda-headshot.png" alt="Amanda" class="w-full h-full object-cover">
+                                class="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-white shadow-2xl mb-8 bg-[#38383a] flex items-center justify-center">
+                                <img src="assets/amanda-headshot.jpeg" alt="Amanda" class="w-full h-full object-contain">
                             </div>
                             <div class="text-right">
                                 <p class="text-2xl font-serif text-charcoal leading-none mb-1">Amanda</p>
@@ -586,22 +878,22 @@
                             <!-- ChatGPT -->
                             <div
                                 class="aspect-square flex items-center justify-center p-12 border-r border-b border-charcoal/5">
-                                <img src="gpt-logo-replacement.png" alt="ChatGPT"
+                                <img src="assets/gpt-logo-replacement.png" alt="ChatGPT"
                                     class="w-24 h-24 object-contain hover:scale-110 transition-transform duration-500">
                             </div>
                             <!-- Gemini -->
                             <div class="aspect-square flex items-center justify-center p-12 border-b border-charcoal/5">
-                                <img src="gemini-logo.webp" alt="Gemini"
+                                <img src="assets/gemini-logo.webp" alt="Gemini"
                                     class="w-24 h-24 object-contain hover:scale-110 transition-transform duration-500">
                             </div>
                             <!-- Claude -->
                             <div class="aspect-square flex items-center justify-center p-12 border-r border-charcoal/5">
-                                <img src="claude-logo.svg" alt="Claude"
+                                <img src="assets/claude-logo.svg" alt="Claude"
                                     class="w-20 h-20 object-contain hover:scale-110 transition-transform duration-500">
                             </div>
                             <!-- Antigravity -->
                             <div class="aspect-square flex items-center justify-center p-12">
-                                <img src="antigravity-logo-replacement.png" alt="Antigravity"
+                                <img src="assets/antigravity-logo.jpeg" alt="Antigravity"
                                     class="w-20 h-20 object-contain hover:scale-110 transition-transform duration-500">
                             </div>
                         </div>
@@ -655,6 +947,115 @@
         });
     </script>
 
+    <!-- Welcome Modal -->
+    <div id="welcome-modal" class="modal-overlay hidden">
+        <div class="modal-box">
+            <div class="modal-top-line"></div>
+            <button id="modal-close-x" class="modal-close-x" aria-label="Close modal">&times;</button>
+            <div class="modal-eyebrow">FEATURED PROJECT</div>
+            <h2 class="modal-headline">FIFA World Cup 2026</h2>
+            <p class="modal-subline">CRM Activation Consultant &middot; Airship &middot; 5 Languages</p>
+            <p class="modal-deliverables">Push Notifications &middot; Email &middot; Dynamic Email</p>
+            <hr class="modal-divider">
+            <div class="modal-buttons">
+                <a href="fifa-case-study.html" class="modal-btn modal-btn-filled">View Case Study</a>
+                <button id="modal-explore-btn" class="modal-btn modal-btn-outline">Explore Portfolio</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Welcome Modal script -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (!sessionStorage.getItem("welcomeModalShown")) {
+                setTimeout(function () {
+                    const modal = document.getElementById("welcome-modal");
+                    if (modal) {
+                        modal.classList.remove("hidden");
+                        // Force reflow
+                        void modal.offsetWidth;
+                        modal.classList.add("active");
+                    }
+                }, 1500);
+            }
+
+            function closeModal() {
+                const modal = document.getElementById("welcome-modal");
+                if (modal) {
+                    modal.classList.remove("active");
+                    sessionStorage.setItem("welcomeModalShown", "true");
+                    setTimeout(function () {
+                        modal.classList.add("hidden");
+                    }, 500);
+                }
+            }
+
+            const closeX = document.getElementById("modal-close-x");
+            const exploreBtn = document.getElementById("modal-explore-btn");
+            const modalOverlay = document.getElementById("welcome-modal");
+
+            if (closeX) closeX.addEventListener("click", closeModal);
+            if (exploreBtn) exploreBtn.addEventListener("click", closeModal);
+            if (modalOverlay) {
+                modalOverlay.addEventListener("click", function (e) {
+                    if (e.target === modalOverlay) {
+                        closeModal();
+                    }
+                });
+            }
+
+            document.addEventListener("keydown", function (e) {
+                if (e.key === "Escape") {
+                    const modal = document.getElementById("welcome-modal");
+                    if (modal && modal.classList.contains("active")) {
+                        closeModal();
+                    }
+                }
+            });
+        });
+    </script>
+
+    <!-- Typewriter Headline Animation -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const line1Text = 'Strategic SEO & ';
+            const line2Text = 'Digital Marketing.';
+            const line1El = document.getElementById('typewriter-line1');
+            const line2El = document.getElementById('typewriter-line2');
+            const cursorEl = document.getElementById('typewriter-cursor');
+            const charDelay = 65;
+            const startDelay = 800;
+
+            if (!line1El || !line2El || !cursorEl) return;
+
+            function typeLine(element, text, callback) {
+                let i = 0;
+                function typeChar() {
+                    if (i < text.length) {
+                        element.textContent += text.charAt(i);
+                        i++;
+                        setTimeout(typeChar, charDelay);
+                    } else if (callback) {
+                        callback();
+                    }
+                }
+                typeChar();
+            }
+
+            setTimeout(function () {
+                // Move cursor next to line 1 while typing
+                typeLine(line1El, line1Text, function () {
+                    // Line 1 done, start line 2
+                    typeLine(line2El, line2Text, function () {
+                        // Both lines done — blink 2-3 times then fade out
+                        cursorEl.classList.add('fade-out');
+                    });
+                });
+            }, startDelay);
+        });
+    </script>
+
+    <script src="assets/scroll-animations.js"></script>
 </body>
 
 </html>
